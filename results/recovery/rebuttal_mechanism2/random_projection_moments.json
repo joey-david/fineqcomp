@@ -1,0 +1,2032 @@
+{
+  "scope": "Exact sphere moments for balanced rank-one projection, checked by deterministic fourth-moment quadrature in tests and Monte Carlo. This is a geometry result, not a loss or accuracy guarantee.",
+  "sites": 196,
+  "global_expected_aligned_gain": 0.0625,
+  "global_expected_norm2_ratio": 0.0430416003242987,
+  "global_expected_residual2_ratio": 0.0391353503242987,
+  "rms_norm_exceeds_raw_at_scale": 4.8200971852873185,
+  "at_scales": [
+    {
+      "scale": 1,
+      "expected_aligned_gain": 0.0625,
+      "rms_update_norm_relative_to_raw": 0.2074646965734139
+    },
+    {
+      "scale": 2,
+      "expected_aligned_gain": 0.125,
+      "rms_update_norm_relative_to_raw": 0.4149293931468278
+    },
+    {
+      "scale": 3,
+      "expected_aligned_gain": 0.1875,
+      "rms_update_norm_relative_to_raw": 0.6223940897202417
+    },
+    {
+      "scale": 4,
+      "expected_aligned_gain": 0.25,
+      "rms_update_norm_relative_to_raw": 0.8298587862936556
+    },
+    {
+      "scale": 6,
+      "expected_aligned_gain": 0.375,
+      "rms_update_norm_relative_to_raw": 1.2447881794404834
+    },
+    {
+      "scale": 8,
+      "expected_aligned_gain": 0.5,
+      "rms_update_norm_relative_to_raw": 1.6597175725873112
+    },
+    {
+      "scale": 12,
+      "expected_aligned_gain": 0.75,
+      "rms_update_norm_relative_to_raw": 2.4895763588809667
+    },
+    {
+      "scale": 16,
+      "expected_aligned_gain": 1.0,
+      "rms_update_norm_relative_to_raw": 3.3194351451746225
+    }
+  ],
+  "monte_carlo": [
+    {
+      "effective_rank": 16.0,
+      "analytic_norm2_ratio": 0.0625,
+      "monte_carlo_norm2_ratio": 0.0625,
+      "relative_error": 0.0
+    },
+    {
+      "effective_rank": 7.213906985870892,
+      "analytic_norm2_ratio": 0.03199273258982949,
+      "monte_carlo_norm2_ratio": 0.032010059465362756,
+      "relative_error": 0.0005415878585743883
+    },
+    {
+      "effective_rank": 1.3205192211682475,
+      "analytic_norm2_ratio": 0.011529580629056414,
+      "monte_carlo_norm2_ratio": 0.01157177214133571,
+      "relative_error": 0.003659414304538311
+    }
+  ],
+  "site_moments": [
+    {
+      "site": "base_model.model.model.layers.0.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 6.4284691323997185,
+      "rank": 16,
+      "effective_rank": 3.155517130715068,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.01790110114831621,
+      "expected_residual2_ratio": 0.01399485114831621,
+      "rms_norm_exceeds_raw_at_scale": 7.474121039552057
+    },
+    {
+      "site": "base_model.model.model.layers.0.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 8.14702637647393,
+      "rank": 16,
+      "effective_rank": 5.046273994923118,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.024466229149038607,
+      "expected_residual2_ratio": 0.020559979149038607,
+      "rms_norm_exceeds_raw_at_scale": 6.393173351141967
+    },
+    {
+      "site": "base_model.model.model.layers.0.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 6.039509394434894,
+      "rank": 16,
+      "effective_rank": 8.346582464712979,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.035925633558031175,
+      "expected_residual2_ratio": 0.032019383558031175,
+      "rms_norm_exceeds_raw_at_scale": 5.275914903785321
+    },
+    {
+      "site": "base_model.model.model.layers.0.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.18562550749676968,
+      "rank": 16,
+      "effective_rank": 7.285023773640218,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.032239665880695205,
+      "expected_residual2_ratio": 0.028333415880695205,
+      "rms_norm_exceeds_raw_at_scale": 5.569352851000915
+    },
+    {
+      "site": "base_model.model.model.layers.0.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8229572438171078,
+      "rank": 16,
+      "effective_rank": 12.326500838069403,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04974479457662987,
+      "expected_residual2_ratio": 0.04583854457662987,
+      "rms_norm_exceeds_raw_at_scale": 4.483592965568298
+    },
+    {
+      "site": "base_model.model.model.layers.0.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.9528634897922987,
+      "rank": 16,
+      "effective_rank": 11.531635894467803,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04698484685579098,
+      "expected_residual2_ratio": 0.04307859685579098,
+      "rms_norm_exceeds_raw_at_scale": 4.6133997970380465
+    },
+    {
+      "site": "base_model.model.model.layers.0.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.11259940482893308,
+      "rank": 16,
+      "effective_rank": 10.4892092055504,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04336530974149445,
+      "expected_residual2_ratio": 0.03945905974149445,
+      "rms_norm_exceeds_raw_at_scale": 4.80207317490318
+    },
+    {
+      "site": "base_model.model.model.layers.1.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 1.6539035490395861,
+      "rank": 16,
+      "effective_rank": 9.50654759707768,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03995329026763083,
+      "expected_residual2_ratio": 0.03604704026763083,
+      "rms_norm_exceeds_raw_at_scale": 5.002921917559504
+    },
+    {
+      "site": "base_model.model.model.layers.1.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 7.222427690242404,
+      "rank": 16,
+      "effective_rank": 3.36113659295635,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.01861505761443177,
+      "expected_residual2_ratio": 0.01470880761443177,
+      "rms_norm_exceeds_raw_at_scale": 7.329389600649118
+    },
+    {
+      "site": "base_model.model.model.layers.1.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 5.208565155512181,
+      "rank": 16,
+      "effective_rank": 5.931936947899024,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.027541447735760498,
+      "expected_residual2_ratio": 0.023635197735760498,
+      "rms_norm_exceeds_raw_at_scale": 6.025687671998242
+    },
+    {
+      "site": "base_model.model.model.layers.1.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.13521699208939414,
+      "rank": 16,
+      "effective_rank": 8.232815149336163,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03553060815741724,
+      "expected_residual2_ratio": 0.03162435815741724,
+      "rms_norm_exceeds_raw_at_scale": 5.305162357324512
+    },
+    {
+      "site": "base_model.model.model.layers.1.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9027935498221559,
+      "rank": 16,
+      "effective_rank": 10.663313662604253,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.043969839106264764,
+      "expected_residual2_ratio": 0.040063589106264764,
+      "rms_norm_exceeds_raw_at_scale": 4.768947723306447
+    },
+    {
+      "site": "base_model.model.model.layers.1.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 1.0368457778054598,
+      "rank": 16,
+      "effective_rank": 8.196363630679656,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.035404040384304364,
+      "expected_residual2_ratio": 0.031497790384304364,
+      "rms_norm_exceeds_raw_at_scale": 5.314636749750064
+    },
+    {
+      "site": "base_model.model.model.layers.1.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.14834150813840827,
+      "rank": 16,
+      "effective_rank": 7.653319970463492,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.033518472119664904,
+      "expected_residual2_ratio": 0.029612222119664904,
+      "rms_norm_exceeds_raw_at_scale": 5.462077941820441
+    },
+    {
+      "site": "base_model.model.model.layers.10.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.2264360745070135,
+      "rank": 16,
+      "effective_rank": 8.549364559000676,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03662973805208568,
+      "expected_residual2_ratio": 0.03272348805208568,
+      "rms_norm_exceeds_raw_at_scale": 5.224961485884363
+    },
+    {
+      "site": "base_model.model.model.layers.10.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 6.217556076603107,
+      "rank": 16,
+      "effective_rank": 10.24295148738199,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04251024822007635,
+      "expected_residual2_ratio": 0.03860399822007635,
+      "rms_norm_exceeds_raw_at_scale": 4.850127769188672
+    },
+    {
+      "site": "base_model.model.model.layers.10.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.257386653012993,
+      "rank": 16,
+      "effective_rank": 13.78211899116605,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05479902427488212,
+      "expected_residual2_ratio": 0.05089277427488212,
+      "rms_norm_exceeds_raw_at_scale": 4.271826319120233
+    },
+    {
+      "site": "base_model.model.model.layers.10.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.12149077829431286,
+      "rank": 16,
+      "effective_rank": 9.73551385737884,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04074831200478764,
+      "expected_residual2_ratio": 0.03684206200478764,
+      "rms_norm_exceeds_raw_at_scale": 4.953876649943472
+    },
+    {
+      "site": "base_model.model.model.layers.10.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.801216946583023,
+      "rank": 16,
+      "effective_rank": 13.050690350799526,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05225934149583169,
+      "expected_residual2_ratio": 0.04835309149583169,
+      "rms_norm_exceeds_raw_at_scale": 4.374395372790724
+    },
+    {
+      "site": "base_model.model.model.layers.10.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7784866323045472,
+      "rank": 16,
+      "effective_rank": 12.882864027786791,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05167661120759302,
+      "expected_residual2_ratio": 0.04777036120759302,
+      "rms_norm_exceeds_raw_at_scale": 4.398990123229134
+    },
+    {
+      "site": "base_model.model.model.layers.10.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1365405244736559,
+      "rank": 16,
+      "effective_rank": 9.205311263810655,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03890733077712033,
+      "expected_residual2_ratio": 0.03500108077712033,
+      "rms_norm_exceeds_raw_at_scale": 5.069723588732888
+    },
+    {
+      "site": "base_model.model.model.layers.11.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.3544008439982997,
+      "rank": 16,
+      "effective_rank": 8.528071721767862,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.036555804589471746,
+      "expected_residual2_ratio": 0.032649554589471746,
+      "rms_norm_exceeds_raw_at_scale": 5.230242512732495
+    },
+    {
+      "site": "base_model.model.model.layers.11.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.408235386053591,
+      "rank": 16,
+      "effective_rank": 11.790908707580938,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04788509967910048,
+      "expected_residual2_ratio": 0.04397884967910048,
+      "rms_norm_exceeds_raw_at_scale": 4.569827450484738
+    },
+    {
+      "site": "base_model.model.model.layers.11.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.4886571290034025,
+      "rank": 16,
+      "effective_rank": 13.534458916885205,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05393909346140696,
+      "expected_residual2_ratio": 0.05003284346140696,
+      "rms_norm_exceeds_raw_at_scale": 4.305743735934599
+    },
+    {
+      "site": "base_model.model.model.layers.11.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11094603446125975,
+      "rank": 16,
+      "effective_rank": 12.050647361935361,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.048786970006720005,
+      "expected_residual2_ratio": 0.044880720006720005,
+      "rms_norm_exceeds_raw_at_scale": 4.52739176752203
+    },
+    {
+      "site": "base_model.model.model.layers.11.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8110077307145309,
+      "rank": 16,
+      "effective_rank": 12.794718594055999,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051370550673805554,
+      "expected_residual2_ratio": 0.047464300673805554,
+      "rms_norm_exceeds_raw_at_scale": 4.412075031160894
+    },
+    {
+      "site": "base_model.model.model.layers.11.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8260496057249321,
+      "rank": 16,
+      "effective_rank": 12.235375912620762,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04942838858548876,
+      "expected_residual2_ratio": 0.04552213858548876,
+      "rms_norm_exceeds_raw_at_scale": 4.4979204874198615
+    },
+    {
+      "site": "base_model.model.model.layers.11.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1109249458018582,
+      "rank": 16,
+      "effective_rank": 10.88048483341307,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04472390567157316,
+      "expected_residual2_ratio": 0.04081765567157316,
+      "rms_norm_exceeds_raw_at_scale": 4.728573440973955
+    },
+    {
+      "site": "base_model.model.model.layers.12.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.236191649666601,
+      "rank": 16,
+      "effective_rank": 9.146219814136586,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.038702152132418705,
+      "expected_residual2_ratio": 0.034795902132418705,
+      "rms_norm_exceeds_raw_at_scale": 5.083144341220668
+    },
+    {
+      "site": "base_model.model.model.layers.12.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.515119627522061,
+      "rank": 16,
+      "effective_rank": 11.57863004647484,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.047148020994704304,
+      "expected_residual2_ratio": 0.043241770994704304,
+      "rms_norm_exceeds_raw_at_scale": 4.605409641971129
+    },
+    {
+      "site": "base_model.model.model.layers.12.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.565860040283531,
+      "rank": 16,
+      "effective_rank": 13.285593850841625,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05307497864875564,
+      "expected_residual2_ratio": 0.04916872864875564,
+      "rms_norm_exceeds_raw_at_scale": 4.340653170218434
+    },
+    {
+      "site": "base_model.model.model.layers.12.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11575788171340419,
+      "rank": 16,
+      "effective_rank": 10.979233965329234,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04506678460183762,
+      "expected_residual2_ratio": 0.04116053460183762,
+      "rms_norm_exceeds_raw_at_scale": 4.710551034132465
+    },
+    {
+      "site": "base_model.model.model.layers.12.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7842147848966283,
+      "rank": 16,
+      "effective_rank": 13.055692620537066,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05227671048797592,
+      "expected_residual2_ratio": 0.04837046048797592,
+      "rms_norm_exceeds_raw_at_scale": 4.373668613683107
+    },
+    {
+      "site": "base_model.model.model.layers.12.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8107945640103449,
+      "rank": 16,
+      "effective_rank": 12.414013707999349,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05004865870833107,
+      "expected_residual2_ratio": 0.04614240870833107,
+      "rms_norm_exceeds_raw_at_scale": 4.469961458403352
+    },
+    {
+      "site": "base_model.model.model.layers.12.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1226052928395106,
+      "rank": 16,
+      "effective_rank": 9.715145473482266,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.040677588449591205,
+      "expected_residual2_ratio": 0.036771338449591205,
+      "rms_norm_exceeds_raw_at_scale": 4.958181276015379
+    },
+    {
+      "site": "base_model.model.model.layers.13.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.4044540880734444,
+      "rank": 16,
+      "effective_rank": 8.317694384489782,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.035825327723922856,
+      "expected_residual2_ratio": 0.031919077723922856,
+      "rms_norm_exceeds_raw_at_scale": 5.28329564768372
+    },
+    {
+      "site": "base_model.model.model.layers.13.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.364267783847277,
+      "rank": 16,
+      "effective_rank": 12.457315540557882,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05019901229360376,
+      "expected_residual2_ratio": 0.04629276229360376,
+      "rms_norm_exceeds_raw_at_scale": 4.463262335284887
+    },
+    {
+      "site": "base_model.model.model.layers.13.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.442122371470805,
+      "rank": 16,
+      "effective_rank": 13.507668294388147,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05384607046662551,
+      "expected_residual2_ratio": 0.04993982046662551,
+      "rms_norm_exceeds_raw_at_scale": 4.3094613734087766
+    },
+    {
+      "site": "base_model.model.model.layers.13.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11947909847244684,
+      "rank": 16,
+      "effective_rank": 11.897360583754907,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04825472424914898,
+      "expected_residual2_ratio": 0.04434847424914898,
+      "rms_norm_exceeds_raw_at_scale": 4.55229167975216
+    },
+    {
+      "site": "base_model.model.model.layers.13.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7795273852478307,
+      "rank": 16,
+      "effective_rank": 13.806518061517703,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.054883743269158694,
+      "expected_residual2_ratio": 0.050977493269158694,
+      "rms_norm_exceeds_raw_at_scale": 4.268528032818849
+    },
+    {
+      "site": "base_model.model.model.layers.13.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8725639992910621,
+      "rank": 16,
+      "effective_rank": 11.0515252291132,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04531779593442083,
+      "expected_residual2_ratio": 0.04141154593442083,
+      "rms_norm_exceeds_raw_at_scale": 4.6974872528615785
+    },
+    {
+      "site": "base_model.model.model.layers.13.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.11779855145208139,
+      "rank": 16,
+      "effective_rank": 10.886283562215835,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04474404014658276,
+      "expected_residual2_ratio": 0.04083779014658276,
+      "rms_norm_exceeds_raw_at_scale": 4.7275094103620505
+    },
+    {
+      "site": "base_model.model.model.layers.14.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.66881310342935,
+      "rank": 16,
+      "effective_rank": 7.2900820350780124,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03225722928846532,
+      "expected_residual2_ratio": 0.02835097928846532,
+      "rms_norm_exceeds_raw_at_scale": 5.567836444667509
+    },
+    {
+      "site": "base_model.model.model.layers.14.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.500360202675011,
+      "rank": 16,
+      "effective_rank": 11.804651649238744,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04793281822652342,
+      "expected_residual2_ratio": 0.04402656822652342,
+      "rms_norm_exceeds_raw_at_scale": 4.567552184438489
+    },
+    {
+      "site": "base_model.model.model.layers.14.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.456534502814276,
+      "rank": 16,
+      "effective_rank": 14.081926423417825,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05584002230353412,
+      "expected_residual2_ratio": 0.05193377230353412,
+      "rms_norm_exceeds_raw_at_scale": 4.23182021152583
+    },
+    {
+      "site": "base_model.model.model.layers.14.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.12022254868517511,
+      "rank": 16,
+      "effective_rank": 11.667913253274891,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0474580321294267,
+      "expected_residual2_ratio": 0.0435517821294267,
+      "rms_norm_exceeds_raw_at_scale": 4.590342987850621
+    },
+    {
+      "site": "base_model.model.model.layers.14.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7883942434536604,
+      "rank": 16,
+      "effective_rank": 12.539981191385351,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05048604580342136,
+      "expected_residual2_ratio": 0.04657979580342136,
+      "rms_norm_exceeds_raw_at_scale": 4.450556527884192
+    },
+    {
+      "site": "base_model.model.model.layers.14.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.801902657756624,
+      "rank": 16,
+      "effective_rank": 12.431060092034965,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05010784754178807,
+      "expected_residual2_ratio": 0.04620159754178807,
+      "rms_norm_exceeds_raw_at_scale": 4.467320654682552
+    },
+    {
+      "site": "base_model.model.model.layers.14.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.11361593506359244,
+      "rank": 16,
+      "effective_rank": 11.14144003729494,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04563000012949632,
+      "expected_residual2_ratio": 0.04172375012949632,
+      "rms_norm_exceeds_raw_at_scale": 4.681389373743227
+    },
+    {
+      "site": "base_model.model.model.layers.15.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.232245434923893,
+      "rank": 16,
+      "effective_rank": 8.824438972053274,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.037584857541851646,
+      "expected_residual2_ratio": 0.033678607541851646,
+      "rms_norm_exceeds_raw_at_scale": 5.158144992732376
+    },
+    {
+      "site": "base_model.model.model.layers.15.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.1525818836425685,
+      "rank": 16,
+      "effective_rank": 12.939053960841095,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051871715141809355,
+      "expected_residual2_ratio": 0.047965465141809355,
+      "rms_norm_exceeds_raw_at_scale": 4.390709417285179
+    },
+    {
+      "site": "base_model.model.model.layers.15.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.302717056130754,
+      "rank": 16,
+      "effective_rank": 14.090874240808926,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.055871091113919885,
+      "expected_residual2_ratio": 0.051964841113919885,
+      "rms_norm_exceeds_raw_at_scale": 4.230643432083836
+    },
+    {
+      "site": "base_model.model.model.layers.15.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10673873851684043,
+      "rank": 16,
+      "effective_rank": 12.1430749775713,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04910789922767813,
+      "expected_residual2_ratio": 0.04520164922767813,
+      "rms_norm_exceeds_raw_at_scale": 4.512573846319191
+    },
+    {
+      "site": "base_model.model.model.layers.15.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7745977642695787,
+      "rank": 16,
+      "effective_rank": 12.822114746859244,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051465676204372375,
+      "expected_residual2_ratio": 0.047559426204372375,
+      "rms_norm_exceeds_raw_at_scale": 4.407995660937137
+    },
+    {
+      "site": "base_model.model.model.layers.15.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7488926463571288,
+      "rank": 16,
+      "effective_rank": 13.17486447407865,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05269050164610642,
+      "expected_residual2_ratio": 0.04878425164610642,
+      "rms_norm_exceeds_raw_at_scale": 4.356461028493259
+    },
+    {
+      "site": "base_model.model.model.layers.15.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1173162718242088,
+      "rank": 16,
+      "effective_rank": 10.603250020465472,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04376128479328289,
+      "expected_residual2_ratio": 0.03985503479328289,
+      "rms_norm_exceeds_raw_at_scale": 4.780297966523468
+    },
+    {
+      "site": "base_model.model.model.layers.16.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.3429644306717785,
+      "rank": 16,
+      "effective_rank": 9.00448514604755,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03821001786822066,
+      "expected_residual2_ratio": 0.03430376786822066,
+      "rms_norm_exceeds_raw_at_scale": 5.115774344504791
+    },
+    {
+      "site": "base_model.model.model.layers.16.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.679916415185243,
+      "rank": 16,
+      "effective_rank": 11.11157883089383,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04552631538504802,
+      "expected_residual2_ratio": 0.04162006538504802,
+      "rms_norm_exceeds_raw_at_scale": 4.686717200151989
+    },
+    {
+      "site": "base_model.model.model.layers.16.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.4846096815859635,
+      "rank": 16,
+      "effective_rank": 13.700083843051889,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05451418001059684,
+      "expected_residual2_ratio": 0.05060793001059684,
+      "rms_norm_exceeds_raw_at_scale": 4.2829722252798454
+    },
+    {
+      "site": "base_model.model.model.layers.16.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.1064409829352894,
+      "rank": 16,
+      "effective_rank": 12.652276360311872,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05087595958441622,
+      "expected_residual2_ratio": 0.04696970958441622,
+      "rms_norm_exceeds_raw_at_scale": 4.433469174228301
+    },
+    {
+      "site": "base_model.model.model.layers.16.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7297783355926273,
+      "rank": 16,
+      "effective_rank": 14.152028493019873,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.056083432267430115,
+      "expected_residual2_ratio": 0.052177182267430115,
+      "rms_norm_exceeds_raw_at_scale": 4.222626878893955
+    },
+    {
+      "site": "base_model.model.model.layers.16.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.761099229102383,
+      "rank": 16,
+      "effective_rank": 12.763119722274201,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05126083236900764,
+      "expected_residual2_ratio": 0.04735458236900764,
+      "rms_norm_exceeds_raw_at_scale": 4.416794293552388
+    },
+    {
+      "site": "base_model.model.model.layers.16.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.10975679817662973,
+      "rank": 16,
+      "effective_rank": 10.170760124429874,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.042259583765381505,
+      "expected_residual2_ratio": 0.038353333765381505,
+      "rms_norm_exceeds_raw_at_scale": 4.864490867765426
+    },
+    {
+      "site": "base_model.model.model.layers.17.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.8092790054328987,
+      "rank": 16,
+      "effective_rank": 7.271624389245314,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03219314024043512,
+      "expected_residual2_ratio": 0.02828689024043512,
+      "rms_norm_exceeds_raw_at_scale": 5.573375822252308
+    },
+    {
+      "site": "base_model.model.model.layers.17.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.462188080113815,
+      "rank": 16,
+      "effective_rank": 11.611054690351072,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.047260606563719,
+      "expected_residual2_ratio": 0.043354356563719,
+      "rms_norm_exceeds_raw_at_scale": 4.599920801802304
+    },
+    {
+      "site": "base_model.model.model.layers.17.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.379530273062847,
+      "rank": 16,
+      "effective_rank": 14.080151350519657,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05583385885597103,
+      "expected_residual2_ratio": 0.05192760885597103,
+      "rms_norm_exceeds_raw_at_scale": 4.232053778421759
+    },
+    {
+      "site": "base_model.model.model.layers.17.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10942249733552725,
+      "rank": 16,
+      "effective_rank": 12.399412393142311,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0499979596984108,
+      "expected_residual2_ratio": 0.0460917096984108,
+      "rms_norm_exceeds_raw_at_scale": 4.472227202853147
+    },
+    {
+      "site": "base_model.model.model.layers.17.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7661039366133987,
+      "rank": 16,
+      "effective_rank": 13.780229100614132,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05479246215491018,
+      "expected_residual2_ratio": 0.05088621215491018,
+      "rms_norm_exceeds_raw_at_scale": 4.2720821152320125
+    },
+    {
+      "site": "base_model.model.model.layers.17.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.755528481025255,
+      "rank": 16,
+      "effective_rank": 13.203718144965169,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05279068800335128,
+      "expected_residual2_ratio": 0.04888443800335128,
+      "rms_norm_exceeds_raw_at_scale": 4.3523252116281945
+    },
+    {
+      "site": "base_model.model.model.layers.17.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.10062844287655126,
+      "rank": 16,
+      "effective_rank": 12.184442952778126,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0492515380304796,
+      "expected_residual2_ratio": 0.0453452880304796,
+      "rms_norm_exceeds_raw_at_scale": 4.505988732279575
+    },
+    {
+      "site": "base_model.model.model.layers.18.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.332202561757531,
+      "rank": 16,
+      "effective_rank": 8.654772924408833,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.036995739320864,
+      "expected_residual2_ratio": 0.033089489320864,
+      "rms_norm_exceeds_raw_at_scale": 5.199051802198778
+    },
+    {
+      "site": "base_model.model.model.layers.18.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.6712656861320285,
+      "rank": 16,
+      "effective_rank": 11.563277389538548,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04709471315811996,
+      "expected_residual2_ratio": 0.04318846315811996,
+      "rms_norm_exceeds_raw_at_scale": 4.608015401451145
+    },
+    {
+      "site": "base_model.model.model.layers.18.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.540207250238718,
+      "rank": 16,
+      "effective_rank": 13.421630248523378,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05354732725181729,
+      "expected_residual2_ratio": 0.04964107725181729,
+      "rms_norm_exceeds_raw_at_scale": 4.321466003275229
+    },
+    {
+      "site": "base_model.model.model.layers.18.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10657151079776007,
+      "rank": 16,
+      "effective_rank": 12.720249421037295,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051111977156379496,
+      "expected_residual2_ratio": 0.047205727156379496,
+      "rms_norm_exceeds_raw_at_scale": 4.423221210470654
+    },
+    {
+      "site": "base_model.model.model.layers.18.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7431777345072446,
+      "rank": 16,
+      "effective_rank": 14.418282171448139,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.057007924206417156,
+      "expected_residual2_ratio": 0.053101674206417156,
+      "rms_norm_exceeds_raw_at_scale": 4.188247965478293
+    },
+    {
+      "site": "base_model.model.model.layers.18.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8448923477668051,
+      "rank": 16,
+      "effective_rank": 12.305365862304877,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04967140924411415,
+      "expected_residual2_ratio": 0.04576515924411415,
+      "rms_norm_exceeds_raw_at_scale": 4.486903809037524
+    },
+    {
+      "site": "base_model.model.model.layers.18.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1103204944425866,
+      "rank": 16,
+      "effective_rank": 11.778160377342502,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04784083464355035,
+      "expected_residual2_ratio": 0.04393458464355035,
+      "rms_norm_exceeds_raw_at_scale": 4.571941092592519
+    },
+    {
+      "site": "base_model.model.model.layers.19.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.2237131360542364,
+      "rank": 16,
+      "effective_rank": 8.205147881753572,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03543454125608879,
+      "expected_residual2_ratio": 0.03152829125608879,
+      "rms_norm_exceeds_raw_at_scale": 5.312348926257021
+    },
+    {
+      "site": "base_model.model.model.layers.19.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.653378573029825,
+      "rank": 16,
+      "effective_rank": 10.513526195481342,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.043449743734310216,
+      "expected_residual2_ratio": 0.039543493734310216,
+      "rms_norm_exceeds_raw_at_scale": 4.797405076244539
+    },
+    {
+      "site": "base_model.model.model.layers.19.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.446192708607957,
+      "rank": 16,
+      "effective_rank": 13.71207249931536,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.054555807289289444,
+      "expected_residual2_ratio": 0.050649557289289444,
+      "rms_norm_exceeds_raw_at_scale": 4.281337912547602
+    },
+    {
+      "site": "base_model.model.model.layers.19.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10555572696999006,
+      "rank": 16,
+      "effective_rank": 12.973328251065697,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05199072309397811,
+      "expected_residual2_ratio": 0.04808447309397811,
+      "rms_norm_exceeds_raw_at_scale": 4.385681321229543
+    },
+    {
+      "site": "base_model.model.model.layers.19.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7068263724514258,
+      "rank": 16,
+      "effective_rank": 14.041337639587347,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.055699089026344954,
+      "expected_residual2_ratio": 0.051792839026344954,
+      "rms_norm_exceeds_raw_at_scale": 4.237170635680803
+    },
+    {
+      "site": "base_model.model.model.layers.19.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8135487734690726,
+      "rank": 16,
+      "effective_rank": 12.292691093935995,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.049627399631722205,
+      "expected_residual2_ratio": 0.045721149631722205,
+      "rms_norm_exceeds_raw_at_scale": 4.488892862865611
+    },
+    {
+      "site": "base_model.model.model.layers.19.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.09475886828594497,
+      "rank": 16,
+      "effective_rank": 12.940303880004988,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05187605513890621,
+      "expected_residual2_ratio": 0.04796980513890621,
+      "rms_norm_exceeds_raw_at_scale": 4.390525748108299
+    },
+    {
+      "site": "base_model.model.model.layers.2.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.0008185671343997,
+      "rank": 16,
+      "effective_rank": 9.80259938841072,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04098124787642611,
+      "expected_residual2_ratio": 0.03707499787642611,
+      "rms_norm_exceeds_raw_at_scale": 4.939777762725116
+    },
+    {
+      "site": "base_model.model.model.layers.2.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 9.989886399165988,
+      "rank": 16,
+      "effective_rank": 3.940099653997463,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.020625346020824522,
+      "expected_residual2_ratio": 0.016719096020824522,
+      "rms_norm_exceeds_raw_at_scale": 6.963047829756494
+    },
+    {
+      "site": "base_model.model.model.layers.2.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.445106229132334,
+      "rank": 16,
+      "effective_rank": 10.926195467404467,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.044882623150709955,
+      "expected_residual2_ratio": 0.040976373150709955,
+      "rms_norm_exceeds_raw_at_scale": 4.7202052588105365
+    },
+    {
+      "site": "base_model.model.model.layers.2.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11932707480936001,
+      "rank": 16,
+      "effective_rank": 10.611761823805372,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04379083966599087,
+      "expected_residual2_ratio": 0.03988458966599087,
+      "rms_norm_exceeds_raw_at_scale": 4.778684558958823
+    },
+    {
+      "site": "base_model.model.model.layers.2.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9536329794552899,
+      "rank": 16,
+      "effective_rank": 11.05359433550864,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04532498033162722,
+      "expected_residual2_ratio": 0.04141873033162722,
+      "rms_norm_exceeds_raw_at_scale": 4.6971149421455385
+    },
+    {
+      "site": "base_model.model.model.layers.2.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.9420198193233627,
+      "rank": 16,
+      "effective_rank": 10.916918342697532,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04485041091214421,
+      "expected_residual2_ratio": 0.04094416091214421,
+      "rms_norm_exceeds_raw_at_scale": 4.7219000157116096
+    },
+    {
+      "site": "base_model.model.model.layers.2.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.11139389394047518,
+      "rank": 16,
+      "effective_rank": 10.9404089117659,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04493197538807604,
+      "expected_residual2_ratio": 0.04102572538807604,
+      "rms_norm_exceeds_raw_at_scale": 4.717612264723962
+    },
+    {
+      "site": "base_model.model.model.layers.20.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 1.9579738307023031,
+      "rank": 16,
+      "effective_rank": 10.013528946292903,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.041713642174628134,
+      "expected_residual2_ratio": 0.037807392174628134,
+      "rms_norm_exceeds_raw_at_scale": 4.8962202338598635
+    },
+    {
+      "site": "base_model.model.model.layers.20.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.799810938458169,
+      "rank": 16,
+      "effective_rank": 10.365573671992607,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04293601969441877,
+      "expected_residual2_ratio": 0.03902976969441877,
+      "rms_norm_exceeds_raw_at_scale": 4.826019909727211
+    },
+    {
+      "site": "base_model.model.model.layers.20.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.669002792825214,
+      "rank": 16,
+      "effective_rank": 12.69903404423792,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05103831265360389,
+      "expected_residual2_ratio": 0.04713206265360389,
+      "rms_norm_exceeds_raw_at_scale": 4.426412116363992
+    },
+    {
+      "site": "base_model.model.model.layers.20.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10570239166233124,
+      "rank": 16,
+      "effective_rank": 13.206274263306707,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0527995634142594,
+      "expected_residual2_ratio": 0.0488933134142594,
+      "rms_norm_exceeds_raw_at_scale": 4.351959391386211
+    },
+    {
+      "site": "base_model.model.model.layers.20.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7437670314391263,
+      "rank": 16,
+      "effective_rank": 14.341955201171077,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05674290000406623,
+      "expected_residual2_ratio": 0.05283665000406623,
+      "rms_norm_exceeds_raw_at_scale": 4.198017416931868
+    },
+    {
+      "site": "base_model.model.model.layers.20.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7383817098411415,
+      "rank": 16,
+      "effective_rank": 13.295920859463402,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05311083631758126,
+      "expected_residual2_ratio": 0.04920458631758126,
+      "rms_norm_exceeds_raw_at_scale": 4.339187631408493
+    },
+    {
+      "site": "base_model.model.model.layers.20.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.09927979200039955,
+      "rank": 16,
+      "effective_rank": 12.761076341984353,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051253737298556784,
+      "expected_residual2_ratio": 0.047347487298556784,
+      "rms_norm_exceeds_raw_at_scale": 4.417099992062317
+    },
+    {
+      "site": "base_model.model.model.layers.21.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 1.8222867434784256,
+      "rank": 16,
+      "effective_rank": 11.45854893335595,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04673107268526371,
+      "expected_residual2_ratio": 0.04282482268526371,
+      "rms_norm_exceeds_raw_at_scale": 4.625909423702971
+    },
+    {
+      "site": "base_model.model.model.layers.21.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.040859459951534,
+      "rank": 16,
+      "effective_rank": 13.271873069848652,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0530273370480856,
+      "expected_residual2_ratio": 0.0491210870480856,
+      "rms_norm_exceeds_raw_at_scale": 4.342602629207366
+    },
+    {
+      "site": "base_model.model.model.layers.21.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.487379222495118,
+      "rank": 16,
+      "effective_rank": 13.851136982353735,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05503867007761713,
+      "expected_residual2_ratio": 0.05113242007761713,
+      "rms_norm_exceeds_raw_at_scale": 4.2625161192362295
+    },
+    {
+      "site": "base_model.model.model.layers.21.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.09970464069235285,
+      "rank": 16,
+      "effective_rank": 12.89544341447179,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051720289633582606,
+      "expected_residual2_ratio": 0.047814039633582606,
+      "rms_norm_exceeds_raw_at_scale": 4.397132230036896
+    },
+    {
+      "site": "base_model.model.model.layers.21.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8002793818178696,
+      "rank": 16,
+      "effective_rank": 15.005286564021777,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05904613390285339,
+      "expected_residual2_ratio": 0.05513988390285339,
+      "rms_norm_exceeds_raw_at_scale": 4.115326212703377
+    },
+    {
+      "site": "base_model.model.model.layers.21.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7031498045361381,
+      "rank": 16,
+      "effective_rank": 14.027304062175446,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05565036132699808,
+      "expected_residual2_ratio": 0.05174411132699808,
+      "rms_norm_exceeds_raw_at_scale": 4.239025272341669
+    },
+    {
+      "site": "base_model.model.model.layers.21.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.11435173378876308,
+      "rank": 16,
+      "effective_rank": 10.030398095596993,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04177221560971178,
+      "expected_residual2_ratio": 0.03786596560971178,
+      "rms_norm_exceeds_raw_at_scale": 4.892786264188692
+    },
+    {
+      "site": "base_model.model.model.layers.22.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.240370961280018,
+      "rank": 16,
+      "effective_rank": 9.435539179397383,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03970673326179647,
+      "expected_residual2_ratio": 0.03580048326179647,
+      "rms_norm_exceeds_raw_at_scale": 5.018430578452837
+    },
+    {
+      "site": "base_model.model.model.layers.22.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.126602023721614,
+      "rank": 16,
+      "effective_rank": 13.3059492266821,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05314565703709063,
+      "expected_residual2_ratio": 0.04923940703709063,
+      "rms_norm_exceeds_raw_at_scale": 4.337765893482373
+    },
+    {
+      "site": "base_model.model.model.layers.22.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.584265687619456,
+      "rank": 16,
+      "effective_rank": 13.969181501497006,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05544854688019794,
+      "expected_residual2_ratio": 0.05154229688019794,
+      "rms_norm_exceeds_raw_at_scale": 4.2467325935466205
+    },
+    {
+      "site": "base_model.model.model.layers.22.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10546804457869438,
+      "rank": 16,
+      "effective_rank": 12.71076547206007,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05107904677798635,
+      "expected_residual2_ratio": 0.04717279677798635,
+      "rms_norm_exceeds_raw_at_scale": 4.424646793842368
+    },
+    {
+      "site": "base_model.model.model.layers.22.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8161293162579223,
+      "rank": 16,
+      "effective_rank": 14.810150578890054,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.058368578398923794,
+      "expected_residual2_ratio": 0.054462328398923794,
+      "rms_norm_exceeds_raw_at_scale": 4.139143107416223
+    },
+    {
+      "site": "base_model.model.model.layers.22.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.769135564879181,
+      "rank": 16,
+      "effective_rank": 13.177835488008126,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.052700817666694884,
+      "expected_residual2_ratio": 0.048794567666694884,
+      "rms_norm_exceeds_raw_at_scale": 4.356034625800191
+    },
+    {
+      "site": "base_model.model.model.layers.22.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.10595789935758798,
+      "rank": 16,
+      "effective_rank": 12.137429244631841,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.049088295988305004,
+      "expected_residual2_ratio": 0.045182045988305004,
+      "rms_norm_exceeds_raw_at_scale": 4.513474796674324
+    },
+    {
+      "site": "base_model.model.model.layers.23.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.1368212908156194,
+      "rank": 16,
+      "effective_rank": 10.865144541723266,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.044670640769872455,
+      "expected_residual2_ratio": 0.040764390769872455,
+      "rms_norm_exceeds_raw_at_scale": 4.7313917569738795
+    },
+    {
+      "site": "base_model.model.model.layers.23.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.199335941097541,
+      "rank": 16,
+      "effective_rank": 12.784501602224328,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05133507500772336,
+      "expected_residual2_ratio": 0.04742882500772336,
+      "rms_norm_exceeds_raw_at_scale": 4.41359927426769
+    },
+    {
+      "site": "base_model.model.model.layers.23.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.761952531771188,
+      "rank": 16,
+      "effective_rank": 14.10064966047036,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05590503354329986,
+      "expected_residual2_ratio": 0.05199878354329986,
+      "rms_norm_exceeds_raw_at_scale": 4.229358931300355
+    },
+    {
+      "site": "base_model.model.model.layers.23.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10019135425635337,
+      "rank": 16,
+      "effective_rank": 13.613072105804376,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05421205592293186,
+      "expected_residual2_ratio": 0.05030580592293186,
+      "rms_norm_exceeds_raw_at_scale": 4.294890157630962
+    },
+    {
+      "site": "base_model.model.model.layers.23.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8938922096407462,
+      "rank": 16,
+      "effective_rank": 14.277984709222281,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.056520780240355145,
+      "expected_residual2_ratio": 0.052614530240355145,
+      "rms_norm_exceeds_raw_at_scale": 4.206258176457605
+    },
+    {
+      "site": "base_model.model.model.layers.23.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7800585148356378,
+      "rank": 16,
+      "effective_rank": 13.184976639672811,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05272561333219726,
+      "expected_residual2_ratio": 0.04881936333219726,
+      "rms_norm_exceeds_raw_at_scale": 4.355010232982209
+    },
+    {
+      "site": "base_model.model.model.layers.23.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.10633236532500845,
+      "rank": 16,
+      "effective_rank": 13.41086819972848,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.053509959026835,
+      "expected_residual2_ratio": 0.049603709026835,
+      "rms_norm_exceeds_raw_at_scale": 4.3229746694528055
+    },
+    {
+      "site": "base_model.model.model.layers.24.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.99777964483749,
+      "rank": 16,
+      "effective_rank": 7.735052296690641,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.033802264919064726,
+      "expected_residual2_ratio": 0.029896014919064726,
+      "rms_norm_exceeds_raw_at_scale": 5.439100699711575
+    },
+    {
+      "site": "base_model.model.model.layers.24.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.661004051975049,
+      "rank": 16,
+      "effective_rank": 12.109133013506343,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04899004518578591,
+      "expected_residual2_ratio": 0.04508379518578591,
+      "rms_norm_exceeds_raw_at_scale": 4.51799847493428
+    },
+    {
+      "site": "base_model.model.model.layers.24.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 5.107622924999969,
+      "rank": 16,
+      "effective_rank": 13.523503133415659,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.053901052546582146,
+      "expected_residual2_ratio": 0.049994802546582146,
+      "rms_norm_exceeds_raw_at_scale": 4.307262867134317
+    },
+    {
+      "site": "base_model.model.model.layers.24.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10465063077683187,
+      "rank": 16,
+      "effective_rank": 13.791381779747018,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.054831186735232705,
+      "expected_residual2_ratio": 0.050924936735232705,
+      "rms_norm_exceeds_raw_at_scale": 4.270573267651169
+    },
+    {
+      "site": "base_model.model.model.layers.24.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9262261963902811,
+      "rank": 16,
+      "effective_rank": 13.790992513074059,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.054829835114840485,
+      "expected_residual2_ratio": 0.050923585114840485,
+      "rms_norm_exceeds_raw_at_scale": 4.2706259046719675
+    },
+    {
+      "site": "base_model.model.model.layers.24.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7338610212938665,
+      "rank": 16,
+      "effective_rank": 14.02036990100394,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0556262843784859,
+      "expected_residual2_ratio": 0.0517200343784859,
+      "rms_norm_exceeds_raw_at_scale": 4.239942570276371
+    },
+    {
+      "site": "base_model.model.model.layers.24.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.125435517216163,
+      "rank": 16,
+      "effective_rank": 11.067467348339301,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04537315051506702,
+      "expected_residual2_ratio": 0.04146690051506702,
+      "rms_norm_exceeds_raw_at_scale": 4.694620945476566
+    },
+    {
+      "site": "base_model.model.model.layers.25.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.964772126538071,
+      "rank": 16,
+      "effective_rank": 8.243960786723882,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0355693082872357,
+      "expected_residual2_ratio": 0.0316630582872357,
+      "rms_norm_exceeds_raw_at_scale": 5.30227550967808
+    },
+    {
+      "site": "base_model.model.model.layers.25.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.869739478456923,
+      "rank": 16,
+      "effective_rank": 11.911304896384346,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04830314200133454,
+      "expected_residual2_ratio": 0.04439689200133454,
+      "rms_norm_exceeds_raw_at_scale": 4.550009561212158
+    },
+    {
+      "site": "base_model.model.model.layers.25.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 5.050288775264674,
+      "rank": 16,
+      "effective_rank": 13.973911203848992,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.055464969457809,
+      "expected_residual2_ratio": 0.051558719457809,
+      "rms_norm_exceeds_raw_at_scale": 4.246103841204899
+    },
+    {
+      "site": "base_model.model.model.layers.25.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10052066873530306,
+      "rank": 16,
+      "effective_rank": 13.756784742905298,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05471105813508784,
+      "expected_residual2_ratio": 0.05080480813508784,
+      "rms_norm_exceeds_raw_at_scale": 4.275259127396686
+    },
+    {
+      "site": "base_model.model.model.layers.25.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9190461436676446,
+      "rank": 16,
+      "effective_rank": 13.269077300914457,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05301762951706409,
+      "expected_residual2_ratio": 0.04911137951706409,
+      "rms_norm_exceeds_raw_at_scale": 4.343000176406369
+    },
+    {
+      "site": "base_model.model.model.layers.25.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7647447515399848,
+      "rank": 16,
+      "effective_rank": 13.8973378140696,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05519908963218611,
+      "expected_residual2_ratio": 0.05129283963218611,
+      "rms_norm_exceeds_raw_at_scale": 4.256317751897576
+    },
+    {
+      "site": "base_model.model.model.layers.25.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.12770489056057005,
+      "rank": 16,
+      "effective_rank": 11.927053588742487,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.048357824960911414,
+      "expected_residual2_ratio": 0.044451574960911414,
+      "rms_norm_exceeds_raw_at_scale": 4.5474362613704225
+    },
+    {
+      "site": "base_model.model.model.layers.26.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.253851960841676,
+      "rank": 16,
+      "effective_rank": 9.31042036994791,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.039272292951208015,
+      "expected_residual2_ratio": 0.035366042951208015,
+      "rms_norm_exceeds_raw_at_scale": 5.0461118263328055
+    },
+    {
+      "site": "base_model.model.model.layers.26.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 6.780262875941785,
+      "rank": 16,
+      "effective_rank": 9.82152004468419,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04104694459959788,
+      "expected_residual2_ratio": 0.03714069459959788,
+      "rms_norm_exceeds_raw_at_scale": 4.935823057046072
+    },
+    {
+      "site": "base_model.model.model.layers.26.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 5.495809095921198,
+      "rank": 16,
+      "effective_rank": 11.948217701520129,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04843131146361156,
+      "expected_residual2_ratio": 0.04452506146361156,
+      "rms_norm_exceeds_raw_at_scale": 4.543984960578122
+    },
+    {
+      "site": "base_model.model.model.layers.26.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11725795098942376,
+      "rank": 16,
+      "effective_rank": 12.639972744124075,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05083323869487526,
+      "expected_residual2_ratio": 0.04692698869487526,
+      "rms_norm_exceeds_raw_at_scale": 4.435331754446981
+    },
+    {
+      "site": "base_model.model.model.layers.26.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9547987708008525,
+      "rank": 16,
+      "effective_rank": 12.867637650422683,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051623741841745424,
+      "expected_residual2_ratio": 0.047717491841745424,
+      "rms_norm_exceeds_raw_at_scale": 4.401242113248471
+    },
+    {
+      "site": "base_model.model.model.layers.26.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8584776561101318,
+      "rank": 16,
+      "effective_rank": 12.88977198451997,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05170059716847211,
+      "expected_residual2_ratio": 0.04779434716847211,
+      "rms_norm_exceeds_raw_at_scale": 4.397969571710806
+    },
+    {
+      "site": "base_model.model.model.layers.26.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.13784623990565537,
+      "rank": 16,
+      "effective_rank": 9.57979140746066,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04020760905368284,
+      "expected_residual2_ratio": 0.03630135905368284,
+      "rms_norm_exceeds_raw_at_scale": 4.987074726261613
+    },
+    {
+      "site": "base_model.model.model.layers.27.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 0.8399667147234946,
+      "rank": 16,
+      "effective_rank": 11.593193527465237,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04719858863703207,
+      "expected_residual2_ratio": 0.04329233863703207,
+      "rms_norm_exceeds_raw_at_scale": 4.6029419080331095
+    },
+    {
+      "site": "base_model.model.model.layers.27.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 5.925750107547655,
+      "rank": 16,
+      "effective_rank": 10.198493922552332,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04235588167552893,
+      "expected_residual2_ratio": 0.03844963167552893,
+      "rms_norm_exceeds_raw_at_scale": 4.858957907007337
+    },
+    {
+      "site": "base_model.model.model.layers.27.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.241186148822209,
+      "rank": 16,
+      "effective_rank": 13.482726648850058,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05375946753072937,
+      "expected_residual2_ratio": 0.04985321753072937,
+      "rms_norm_exceeds_raw_at_scale": 4.312931104790069
+    },
+    {
+      "site": "base_model.model.model.layers.27.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10782694869851588,
+      "rank": 16,
+      "effective_rank": 12.474314308023766,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05025803579174919,
+      "expected_residual2_ratio": 0.04635178579174919,
+      "rms_norm_exceeds_raw_at_scale": 4.460640717236342
+    },
+    {
+      "site": "base_model.model.model.layers.27.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8535337391309089,
+      "rank": 16,
+      "effective_rank": 10.81663461104448,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04450220351057111,
+      "expected_residual2_ratio": 0.04059595351057111,
+      "rms_norm_exceeds_raw_at_scale": 4.740337268995504
+    },
+    {
+      "site": "base_model.model.model.layers.27.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.854568487480132,
+      "rank": 16,
+      "effective_rank": 12.26659928576343,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.049536803075567466,
+      "expected_residual2_ratio": 0.045630553075567466,
+      "rms_norm_exceeds_raw_at_scale": 4.492995796827242
+    },
+    {
+      "site": "base_model.model.model.layers.27.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.09694117940250697,
+      "rank": 16,
+      "effective_rank": 9.635012570184472,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.040399349202029415,
+      "expected_residual2_ratio": 0.036493099202029415,
+      "rms_norm_exceeds_raw_at_scale": 4.975226023822708
+    },
+    {
+      "site": "base_model.model.model.layers.3.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.3966095222071133,
+      "rank": 16,
+      "effective_rank": 7.499345363932399,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.032983838069209716,
+      "expected_residual2_ratio": 0.029077588069209716,
+      "rms_norm_exceeds_raw_at_scale": 5.506167328568534
+    },
+    {
+      "site": "base_model.model.model.layers.3.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 9.649382197008807,
+      "rank": 16,
+      "effective_rank": 5.029476694206839,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.02440790518821819,
+      "expected_residual2_ratio": 0.02050165518821819,
+      "rms_norm_exceeds_raw_at_scale": 6.400807203857798
+    },
+    {
+      "site": "base_model.model.model.layers.3.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 5.187727717573346,
+      "rank": 16,
+      "effective_rank": 9.918389884230761,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.041383298209134584,
+      "expected_residual2_ratio": 0.037477048209134584,
+      "rms_norm_exceeds_raw_at_scale": 4.915723534493333
+    },
+    {
+      "site": "base_model.model.model.layers.3.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11484936180166634,
+      "rank": 16,
+      "effective_rank": 11.705305100524615,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.047587864932377134,
+      "expected_residual2_ratio": 0.043681614932377134,
+      "rms_norm_exceeds_raw_at_scale": 4.584076850986231
+    },
+    {
+      "site": "base_model.model.model.layers.3.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8929433825323005,
+      "rank": 16,
+      "effective_rank": 12.112230465479827,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04900080022736051,
+      "expected_residual2_ratio": 0.04509455022736051,
+      "rms_norm_exceeds_raw_at_scale": 4.517502626623769
+    },
+    {
+      "site": "base_model.model.model.layers.3.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8870554540090463,
+      "rank": 16,
+      "effective_rank": 11.681698148889495,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.047505896350310745,
+      "expected_residual2_ratio": 0.043599646350310745,
+      "rms_norm_exceeds_raw_at_scale": 4.588029921704173
+    },
+    {
+      "site": "base_model.model.model.layers.3.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1239647725242625,
+      "rank": 16,
+      "effective_rank": 11.252929149237566,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.046017115101519325,
+      "expected_residual2_ratio": 0.042110865101519325,
+      "rms_norm_exceeds_raw_at_scale": 4.661656896515834
+    },
+    {
+      "site": "base_model.model.model.layers.4.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.355590096665339,
+      "rank": 16,
+      "effective_rank": 8.842103942290233,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03764619424406331,
+      "expected_residual2_ratio": 0.03373994424406331,
+      "rms_norm_exceeds_raw_at_scale": 5.153941213502192
+    },
+    {
+      "site": "base_model.model.model.layers.4.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 10.293213718334732,
+      "rank": 16,
+      "effective_rank": 5.087804158882842,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.02461043110723209,
+      "expected_residual2_ratio": 0.02070418110723209,
+      "rms_norm_exceeds_raw_at_scale": 6.374415806087518
+    },
+    {
+      "site": "base_model.model.model.layers.4.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.754581936654195,
+      "rank": 16,
+      "effective_rank": 11.841417677478093,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.048060478046798936,
+      "expected_residual2_ratio": 0.044154228046798936,
+      "rms_norm_exceeds_raw_at_scale": 4.561481909678317
+    },
+    {
+      "site": "base_model.model.model.layers.4.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11576332679420581,
+      "rank": 16,
+      "effective_rank": 9.950203705254014,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04149376286546533,
+      "expected_residual2_ratio": 0.03758751286546533,
+      "rms_norm_exceeds_raw_at_scale": 4.909175856507024
+    },
+    {
+      "site": "base_model.model.model.layers.4.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9936598851915055,
+      "rank": 16,
+      "effective_rank": 10.564441396949793,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04362653262829789,
+      "expected_residual2_ratio": 0.03972028262829789,
+      "rms_norm_exceeds_raw_at_scale": 4.787674886218254
+    },
+    {
+      "site": "base_model.model.model.layers.4.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.8721614217435539,
+      "rank": 16,
+      "effective_rank": 10.928619713663153,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.044891040672441505,
+      "expected_residual2_ratio": 0.040984790672441505,
+      "rms_norm_exceeds_raw_at_scale": 4.719762695077546
+    },
+    {
+      "site": "base_model.model.model.layers.4.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.12203763957959622,
+      "rank": 16,
+      "effective_rank": 9.909100751651494,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04135104427656769,
+      "expected_residual2_ratio": 0.03744479427656769,
+      "rms_norm_exceeds_raw_at_scale": 4.91764029998965
+    },
+    {
+      "site": "base_model.model.model.layers.5.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 3.2558662274879775,
+      "rank": 16,
+      "effective_rank": 6.361570733836481,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.02903323171471,
+      "expected_residual2_ratio": 0.02512698171471,
+      "rms_norm_exceeds_raw_at_scale": 5.868840543528243
+    },
+    {
+      "site": "base_model.model.model.layers.5.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 7.96971311356324,
+      "rank": 16,
+      "effective_rank": 6.37562886506883,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.02908204467037788,
+      "expected_residual2_ratio": 0.02517579467037788,
+      "rms_norm_exceeds_raw_at_scale": 5.8639131774046
+    },
+    {
+      "site": "base_model.model.model.layers.5.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.957496478133478,
+      "rank": 16,
+      "effective_rank": 10.730594263948577,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.044203452305377006,
+      "expected_residual2_ratio": 0.040297202305377006,
+      "rms_norm_exceeds_raw_at_scale": 4.756329195162193
+    },
+    {
+      "site": "base_model.model.model.layers.5.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.12790987871816248,
+      "rank": 16,
+      "effective_rank": 10.592162242348525,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.043722785563710155,
+      "expected_residual2_ratio": 0.039816535563710155,
+      "rms_norm_exceeds_raw_at_scale": 4.78240210160532
+    },
+    {
+      "site": "base_model.model.model.layers.5.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.9380391870991148,
+      "rank": 16,
+      "effective_rank": 10.937711267851856,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04492260856893006,
+      "expected_residual2_ratio": 0.04101635856893006,
+      "rms_norm_exceeds_raw_at_scale": 4.718104074071944
+    },
+    {
+      "site": "base_model.model.model.layers.5.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.9635584045148116,
+      "rank": 16,
+      "effective_rank": 10.264481742708638,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.042585006051071655,
+      "expected_residual2_ratio": 0.038678756051071655,
+      "rms_norm_exceeds_raw_at_scale": 4.8458687079047404
+    },
+    {
+      "site": "base_model.model.model.layers.5.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.1458053850532952,
+      "rank": 16,
+      "effective_rank": 9.039712825985008,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03833233620133683,
+      "expected_residual2_ratio": 0.03442608620133683,
+      "rms_norm_exceeds_raw_at_scale": 5.1076056148581985
+    },
+    {
+      "site": "base_model.model.model.layers.6.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.491914644591648,
+      "rank": 16,
+      "effective_rank": 8.47976176998562,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03638806170133896,
+      "expected_residual2_ratio": 0.03248181170133896,
+      "rms_norm_exceeds_raw_at_scale": 5.242283923767368
+    },
+    {
+      "site": "base_model.model.model.layers.6.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 7.021197992261827,
+      "rank": 16,
+      "effective_rank": 8.101879722242398,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0350759712577861,
+      "expected_residual2_ratio": 0.031169721257786102,
+      "rms_norm_exceeds_raw_at_scale": 5.3394330730793405
+    },
+    {
+      "site": "base_model.model.model.layers.6.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.726971507284732,
+      "rank": 16,
+      "effective_rank": 12.404253015471422,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.050014767414831324,
+      "expected_residual2_ratio": 0.046108517414831324,
+      "rms_norm_exceeds_raw_at_scale": 4.471475682385479
+    },
+    {
+      "site": "base_model.model.model.layers.6.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.11165668564134691,
+      "rank": 16,
+      "effective_rank": 10.956847317501385,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.0449890531857687,
+      "expected_residual2_ratio": 0.0410828031857687,
+      "rms_norm_exceeds_raw_at_scale": 4.714618687843954
+    },
+    {
+      "site": "base_model.model.model.layers.6.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 1.031358971127872,
+      "rank": 16,
+      "effective_rank": 9.923554077159064,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.041401229434580085,
+      "expected_residual2_ratio": 0.037494979434580085,
+      "rms_norm_exceeds_raw_at_scale": 4.914658898318537
+    },
+    {
+      "site": "base_model.model.model.layers.6.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 1.0948960694514311,
+      "rank": 16,
+      "effective_rank": 8.927103896400082,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.037941332973611394,
+      "expected_residual2_ratio": 0.034035082973611394,
+      "rms_norm_exceeds_raw_at_scale": 5.133856292282908
+    },
+    {
+      "site": "base_model.model.model.layers.6.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.14462595749229254,
+      "rank": 16,
+      "effective_rank": 8.588329454070808,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.03676503282663475,
+      "expected_residual2_ratio": 0.03285878282663475,
+      "rms_norm_exceeds_raw_at_scale": 5.215338734511269
+    },
+    {
+      "site": "base_model.model.model.layers.7.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.6185399285789503,
+      "rank": 16,
+      "effective_rank": 7.834829250852196,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.034148712676570124,
+      "expected_residual2_ratio": 0.030242462676570124,
+      "rms_norm_exceeds_raw_at_scale": 5.411439803666572
+    },
+    {
+      "site": "base_model.model.model.layers.7.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 7.180386658147288,
+      "rank": 16,
+      "effective_rank": 8.826841516301183,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.037593199709379105,
+      "expected_residual2_ratio": 0.033686949709379105,
+      "rms_norm_exceeds_raw_at_scale": 5.157572648566132
+    },
+    {
+      "site": "base_model.model.model.layers.7.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.440943870218969,
+      "rank": 16,
+      "effective_rank": 13.594156056357503,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05414637519568578,
+      "expected_residual2_ratio": 0.05024012519568578,
+      "rms_norm_exceeds_raw_at_scale": 4.297494265607182
+    },
+    {
+      "site": "base_model.model.model.layers.7.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.0951832362074355,
+      "rank": 16,
+      "effective_rank": 12.736529076616511,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.051168503738251776,
+      "expected_residual2_ratio": 0.047262253738251776,
+      "rms_norm_exceeds_raw_at_scale": 4.420777337300574
+    },
+    {
+      "site": "base_model.model.model.layers.7.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.7977246153687646,
+      "rank": 16,
+      "effective_rank": 13.87551484801225,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05512331544448698,
+      "expected_residual2_ratio": 0.05121706544448698,
+      "rms_norm_exceeds_raw_at_scale": 4.259242179225989
+    },
+    {
+      "site": "base_model.model.model.layers.7.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7182119389240692,
+      "rank": 16,
+      "effective_rank": 13.094036592485985,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05240984927946522,
+      "expected_residual2_ratio": 0.04850359927946522,
+      "rms_norm_exceeds_raw_at_scale": 4.36810978032354
+    },
+    {
+      "site": "base_model.model.model.layers.7.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.12353277596270107,
+      "rank": 16,
+      "effective_rank": 9.993143569528879,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04164285961641972,
+      "expected_residual2_ratio": 0.03773660961641972,
+      "rms_norm_exceeds_raw_at_scale": 4.900379648611728
+    },
+    {
+      "site": "base_model.model.model.layers.8.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.6750798074519544,
+      "rank": 16,
+      "effective_rank": 7.4448276897397845,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.032794540589374255,
+      "expected_residual2_ratio": 0.028888290589374255,
+      "rms_norm_exceeds_raw_at_scale": 5.5220358817291135
+    },
+    {
+      "site": "base_model.model.model.layers.8.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 6.373583883849554,
+      "rank": 16,
+      "effective_rank": 9.612425120152215,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04032092055608408,
+      "expected_residual2_ratio": 0.03641467055608408,
+      "rms_norm_exceeds_raw_at_scale": 4.980062355354944
+    },
+    {
+      "site": "base_model.model.model.layers.8.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 4.570389599166448,
+      "rank": 16,
+      "effective_rank": 13.244634430862751,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.052932758440495664,
+      "expected_residual2_ratio": 0.049026508440495664,
+      "rms_norm_exceeds_raw_at_scale": 4.346480511463763
+    },
+    {
+      "site": "base_model.model.model.layers.8.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.1073524519051009,
+      "rank": 16,
+      "effective_rank": 11.637938854886311,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.047353954357244134,
+      "expected_residual2_ratio": 0.043447704357244134,
+      "rms_norm_exceeds_raw_at_scale": 4.595384704607852
+    },
+    {
+      "site": "base_model.model.model.layers.8.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8261720000009227,
+      "rank": 16,
+      "effective_rank": 12.141787918021038,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.049103430270906384,
+      "expected_residual2_ratio": 0.045197180270906384,
+      "rms_norm_exceeds_raw_at_scale": 4.512779188782176
+    },
+    {
+      "site": "base_model.model.model.layers.8.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7474376601908415,
+      "rank": 16,
+      "effective_rank": 12.995354598504411,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.052067203467029206,
+      "expected_residual2_ratio": 0.048160953467029206,
+      "rms_norm_exceeds_raw_at_scale": 4.382459121995008
+    },
+    {
+      "site": "base_model.model.model.layers.8.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.12428457085611905,
+      "rank": 16,
+      "effective_rank": 10.404786780056215,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04307217631963964,
+      "expected_residual2_ratio": 0.03916592631963964,
+      "rms_norm_exceeds_raw_at_scale": 4.818386040805049
+    },
+    {
+      "site": "base_model.model.model.layers.9.mlp.down_proj.lora_A.default.weight",
+      "raw_energy": 2.2052848341905706,
+      "rank": 16,
+      "effective_rank": 8.204781066658718,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.035433267592564995,
+      "expected_residual2_ratio": 0.031527017592564995,
+      "rms_norm_exceeds_raw_at_scale": 5.312444402693586
+    },
+    {
+      "site": "base_model.model.model.layers.9.mlp.gate_proj.lora_A.default.weight",
+      "raw_energy": 7.157552010445055,
+      "rank": 16,
+      "effective_rank": 8.353194580099386,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.035948592292011756,
+      "expected_residual2_ratio": 0.032042342292011756,
+      "rms_norm_exceeds_raw_at_scale": 5.2742298910348175
+    },
+    {
+      "site": "base_model.model.model.layers.9.mlp.up_proj.lora_A.default.weight",
+      "raw_energy": 3.9029372845918657,
+      "rank": 16,
+      "effective_rank": 14.185657325440062,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05620019904666688,
+      "expected_residual2_ratio": 0.05229394904666688,
+      "rms_norm_exceeds_raw_at_scale": 4.218237936118595
+    },
+    {
+      "site": "base_model.model.model.layers.9.self_attn.k_proj.lora_A.default.weight",
+      "raw_energy": 0.10933410037286172,
+      "rank": 16,
+      "effective_rank": 12.134974080830222,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04907977111399383,
+      "expected_residual2_ratio": 0.04517352111399383,
+      "rms_norm_exceeds_raw_at_scale": 4.513866761977137
+    },
+    {
+      "site": "base_model.model.model.layers.9.self_attn.o_proj.lora_A.default.weight",
+      "raw_energy": 0.8015431096813413,
+      "rank": 16,
+      "effective_rank": 14.040205096826934,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.055695156586204636,
+      "expected_residual2_ratio": 0.051788906586204636,
+      "rms_norm_exceeds_raw_at_scale": 4.237320218937247
+    },
+    {
+      "site": "base_model.model.model.layers.9.self_attn.q_proj.lora_A.default.weight",
+      "raw_energy": 0.7013224517055007,
+      "rank": 16,
+      "effective_rank": 13.021059324345934,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.05215645598731227,
+      "expected_residual2_ratio": 0.04825020598731227,
+      "rms_norm_exceeds_raw_at_scale": 4.378707783889889
+    },
+    {
+      "site": "base_model.model.model.layers.9.self_attn.v_proj.lora_A.default.weight",
+      "raw_energy": 0.12393640804285552,
+      "rank": 16,
+      "effective_rank": 10.485250903724536,
+      "expected_aligned_gain": 0.0625,
+      "expected_norm2_ratio": 0.04335156563793242,
+      "expected_residual2_ratio": 0.03944531563793242,
+      "rms_norm_exceeds_raw_at_scale": 4.802834334964419
+    }
+  ]
+}

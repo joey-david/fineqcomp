@@ -1,0 +1,130 @@
+{
+ "1-bit study/rank1_codec": {
+  "reference": "shrinkage_rank1",
+  "gain": 0.4053,
+  "rmse_pp_predicted": 1.522692323995745,
+  "rmse_pp_unscaled": 13.939552041264132,
+  "rmse_pp_norm_matched": 7.05182893329574,
+  "attenuation_regime_rmse_pp_predicted": 1.522692323995745,
+  "attenuation_regime_rmse_pp_unscaled": 13.939552041264132,
+  "attenuation_regime_rmse_pp_norm_matched": 7.05182893329574,
+  "attenuation_regime_points": 15,
+  "points": {
+   "predicted": 15,
+   "unscaled": 15,
+   "norm_matched": 15
+  }
+ },
+ "1-bit study/random_rank1_d0": {
+  "reference": "shrinkage_rank16",
+  "gain": 0.0625,
+  "rmse_pp_predicted": 1.4467796294862267,
+  "rmse_pp_unscaled": 20.61498915298715,
+  "rmse_pp_norm_matched": 4.0389479352694835,
+  "attenuation_regime_rmse_pp_predicted": 1.4467796294862267,
+  "attenuation_regime_rmse_pp_unscaled": 20.61498915298715,
+  "attenuation_regime_rmse_pp_norm_matched": 4.0389479352694835,
+  "attenuation_regime_points": 15,
+  "points": {
+   "predicted": 15,
+   "unscaled": 15,
+   "norm_matched": 15
+  }
+ },
+ "1-bit study/random_rank1_d1": {
+  "reference": "shrinkage_rank16",
+  "gain": 0.0625,
+  "rmse_pp_predicted": 1.1990061470821338,
+  "rmse_pp_unscaled": 20.498961129955035,
+  "rmse_pp_norm_matched": 4.1847348397362785,
+  "attenuation_regime_rmse_pp_predicted": 1.1990061470821338,
+  "attenuation_regime_rmse_pp_unscaled": 20.498961129955035,
+  "attenuation_regime_rmse_pp_norm_matched": 4.1847348397362785,
+  "attenuation_regime_points": 15,
+  "points": {
+   "predicted": 15,
+   "unscaled": 15,
+   "norm_matched": 15
+  }
+ },
+ "1-bit study/random_rank1_d2": {
+  "reference": "shrinkage_rank16",
+  "gain": 0.0625,
+  "rmse_pp_predicted": 0.8370057966965985,
+  "rmse_pp_unscaled": 20.361910701292434,
+  "rmse_pp_norm_matched": 4.2639545996233865,
+  "attenuation_regime_rmse_pp_predicted": 0.8370057966965985,
+  "attenuation_regime_rmse_pp_unscaled": 20.361910701292434,
+  "attenuation_regime_rmse_pp_norm_matched": 4.2639545996233865,
+  "attenuation_regime_points": 15,
+  "points": {
+   "predicted": 15,
+   "unscaled": 15,
+   "norm_matched": 15
+  }
+ },
+ "2-bit study/rank1_codec": {
+  "reference": "shrinkage_rank1",
+  "gain": 0.7764,
+  "rmse_pp_predicted": 9.932917315645952,
+  "rmse_pp_unscaled": 6.050930227143312,
+  "rmse_pp_norm_matched": 6.508175135727325,
+  "attenuation_regime_rmse_pp_predicted": 1.2174821609032977,
+  "attenuation_regime_rmse_pp_unscaled": 5.447496092262359,
+  "attenuation_regime_rmse_pp_norm_matched": 2.182773339256974,
+  "attenuation_regime_points": 13,
+  "points": {
+   "predicted": 21,
+   "unscaled": 21,
+   "norm_matched": 21
+  }
+ },
+ "2-bit study/random_rank1_d0": {
+  "reference": "shrinkage_rank16",
+  "gain": 0.0625,
+  "rmse_pp_predicted": 11.28950580337946,
+  "rmse_pp_unscaled": 38.08122758236522,
+  "rmse_pp_norm_matched": 12.287765814380789,
+  "attenuation_regime_rmse_pp_predicted": 11.28950580337946,
+  "attenuation_regime_rmse_pp_unscaled": 38.08122758236522,
+  "attenuation_regime_rmse_pp_norm_matched": 12.287765814380789,
+  "attenuation_regime_points": 21,
+  "points": {
+   "predicted": 21,
+   "unscaled": 21,
+   "norm_matched": 21
+  }
+ },
+ "2-bit study/random_rank1_d1": {
+  "reference": "shrinkage_rank16",
+  "gain": 0.0625,
+  "rmse_pp_predicted": 5.918660549100046,
+  "rmse_pp_unscaled": 40.042041398573566,
+  "rmse_pp_norm_matched": 14.269479061444631,
+  "attenuation_regime_rmse_pp_predicted": 5.918660549100046,
+  "attenuation_regime_rmse_pp_unscaled": 40.042041398573566,
+  "attenuation_regime_rmse_pp_norm_matched": 14.269479061444631,
+  "attenuation_regime_points": 21,
+  "points": {
+   "predicted": 21,
+   "unscaled": 21,
+   "norm_matched": 21
+  }
+ },
+ "2-bit study/random_rank1_d2": {
+  "reference": "shrinkage_rank16",
+  "gain": 0.0625,
+  "rmse_pp_predicted": 3.8088863209446004,
+  "rmse_pp_unscaled": 41.42795109916893,
+  "rmse_pp_norm_matched": 16.203677113892418,
+  "attenuation_regime_rmse_pp_predicted": 3.8088863209446004,
+  "attenuation_regime_rmse_pp_unscaled": 41.42795109916893,
+  "attenuation_regime_rmse_pp_norm_matched": 16.203677113892418,
+  "attenuation_regime_points": 21,
+  "points": {
+   "predicted": 21,
+   "unscaled": 21,
+   "norm_matched": 21
+  }
+ }
+}

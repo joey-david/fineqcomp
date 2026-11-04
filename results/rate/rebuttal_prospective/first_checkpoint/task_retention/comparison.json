@@ -1,0 +1,120 @@
+{
+  "rows": [
+    {
+      "key": "sub0_08_16",
+      "codec_key": "sub0_08_16",
+      "file_bits": 16039504,
+      "file_bits_per_value": 0.5358366900998905,
+      "retained_loss_gain": 0.8619829650229077,
+      "task_accuracy": 0.58,
+      "retained_task_gain": 0.6743002544529262,
+      "retained_task_gain_ci95": [
+        0.6192893401015228,
+        0.7300771208226221
+      ],
+      "accuracy_difference_vs_raw_ci95": [
+        -0.30785123966942146,
+        -0.20841683366733466
+      ]
+    },
+    {
+      "key": "loss90",
+      "codec_key": "sub0_10_16",
+      "file_bits": 19793712,
+      "file_bits_per_value": 0.6612546823686372,
+      "retained_loss_gain": 0.9176027794136672,
+      "task_accuracy": 0.638,
+      "retained_task_gain": 0.7480916030534351,
+      "retained_task_gain_ci95": [
+        0.6980676328502415,
+        0.7959697732997482
+      ],
+      "accuracy_difference_vs_raw_ci95": [
+        -0.2432446363889663,
+        -0.15697586682888026
+      ]
+    },
+    {
+      "key": "loss95",
+      "codec_key": "sub0_12_16",
+      "file_bits": 23536432,
+      "file_bits_per_value": 0.7862888914545704,
+      "retained_loss_gain": 0.956809941124359,
+      "task_accuracy": 0.718,
+      "retained_task_gain": 0.8498727735368957,
+      "retained_task_gain_ci95": [
+        0.8060434602804617,
+        0.8888888888888888
+      ],
+      "accuracy_difference_vs_raw_ci95": [
+        -0.15766761065753745,
+        -0.08471074380165289
+      ]
+    },
+    {
+      "key": "binary",
+      "codec_key": "binary",
+      "file_bits": 30911480,
+      "file_bits_per_value": 1.032669409807745,
+      "retained_loss_gain": 0.9884329101241306,
+      "task_accuracy": 0.812,
+      "retained_task_gain": 0.9694656488549618,
+      "retained_task_gain_ci95": [
+        0.9484771481687149,
+        0.9891015578722899
+      ],
+      "accuracy_difference_vs_raw_ci95": [
+        -0.04193050314465409,
+        -0.008280719728501005
+      ]
+    },
+    {
+      "key": "uniform2",
+      "codec_key": "uniform2",
+      "file_bits": 59308136,
+      "file_bits_per_value": 1.9813253134407498,
+      "retained_loss_gain": 0.9995181108426304,
+      "task_accuracy": 0.832,
+      "retained_task_gain": 0.9949109414758269,
+      "retained_task_gain_ci95": [
+        0.9840848806366048,
+        1.0
+      ],
+      "accuracy_difference_vs_raw_ci95": [
+        -0.012121212121212121,
+        0.0
+      ]
+    }
+  ],
+  "examples": 500,
+  "clusters": 30,
+  "cluster_fields": [
+    "company",
+    "year"
+  ],
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261107,
+    "method": "Paired company-year resampling; ratio of sums of per-example coded-minus-base and raw-minus-base correctness; all 10000 raw-gain denominators positive",
+    "invalid_denominator_draws": 0
+  },
+  "input_sha256": {
+    "qwen3b_xbrl/seed11/base.jsonl": "426527fd8dcd479d368ecebcaa909d20c31171281e00dd5061f65005d66a69a6",
+    "qwen3b_xbrl/seed11/raw.jsonl": "5e17634694f3a5b78f719fca404e087c73fe8840afac80741a6dcbd144d063d1",
+    "qwen3b_xbrl/seed11/loss90.jsonl": "e0b307ff4b1501b0eeacd68003b9908274c734ecd727250c342bcc9d7f3ddbfe",
+    "qwen3b_xbrl/seed11/loss95.jsonl": "38eec1aecdaf563ee0a158067ffc32608337b8a857d90ab1da8fe5ab3ee7bf77",
+    "task_binary.jsonl": "b5b52c6b9c72947e1b77dc01c7f21c36d4017600073337e17c6cb75999530116",
+    "task_uniform2.jsonl": "57535b0435320fccad60b0c4fab35b616ae9613caa43fd7964c334418a00eeb3",
+    "task_sub0_08_16.jsonl": "6c8675c0b745d0cb94671fe33292921547c48d6a45af5960ca81a15754d202a7"
+  },
+  "boundary": "One checkpoint; conditional example/group uncertainty, not adapter seed uncertainty. Loss90/loss95 selected by loss and size after earlier task anchors were inspected. No universal loss-to-task guarantee.",
+  "loss_reference": "max(raw gain, best decoded gain) on original calibration examples",
+  "test_structure": {
+    "companies": 30,
+    "company_year_groups": 30,
+    "year_counts": {
+      "2023": 500
+    },
+    "inference": "The test has one year per company, so company-year and company resampling coincide here. Train-year separation has not been checked in this analysis."
+  }
+}

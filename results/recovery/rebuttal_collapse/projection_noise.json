@@ -1,0 +1,31 @@
+{
+  "scope": "Retrospective. Spectrum-derived threshold; no accuracy fit. Confirmation on new draws pending.",
+  "rms_norm_crossing": 4.8200971852873185,
+  "expected_norm_slope": 0.2074646965734139,
+  "rows": [
+    {
+      "family": "random_rank1_d0",
+      "actual_norm_slope": 0.2202205093536436,
+      "low_rmse_pp": 2.0353543877320575,
+      "high_rmse_pp": 25.524921252342224,
+      "low_points": 17,
+      "high_points": 4
+    },
+    {
+      "family": "random_rank1_d1",
+      "actual_norm_slope": 0.21070965011567827,
+      "low_rmse_pp": 1.4626686261091142,
+      "high_rmse_pp": 13.221872077530017,
+      "low_points": 17,
+      "high_points": 4
+    },
+    {
+      "family": "random_rank1_d2",
+      "actual_norm_slope": 0.20944263627497078,
+      "low_rmse_pp": 0.8316772760532005,
+      "high_rmse_pp": 8.55717877819409,
+      "low_points": 17,
+      "high_points": 4
+    }
+  ]
+}

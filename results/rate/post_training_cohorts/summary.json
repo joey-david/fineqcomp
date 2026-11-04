@@ -1,0 +1,114 @@
+{
+  "codec_comparison": {
+    "adapters_approximately": 20,
+    "kendall_tau_b_overall": 0.51,
+    "kendall_tau_b_xbrl": 0.24,
+    "reported_conclusion": "Receiver dependence and corpus reorderings persist across the two codecs."
+  },
+  "task_retention": {
+    "total_configurations": 9,
+    "configurations_at_least_90_percent_task_gain": 5,
+    "paired_accuracy_drops_ci95_excludes_zero": 5,
+    "selection": "At least 90% of calibration NLL gain",
+    "reported_cases": [
+      {
+        "model": "Mistral",
+        "task": "GSM8K",
+        "raw_accuracy_percent": 63.2,
+        "coded_accuracy_percent": 48.6,
+        "task_gain_retained_percent": 74.3,
+        "test_nll_gain_retained_percent": 258
+      },
+      {
+        "model": "Mistral",
+        "task": "XBRL",
+        "raw_accuracy_percent": 83.4,
+        "coded_accuracy_percent": 70.2,
+        "task_gain_retained_percent": 84.1,
+        "test_nll_gain_retained_percent": 146
+      },
+      {
+        "model": "Llama",
+        "task": "XBRL",
+        "raw_accuracy_percent": 83.4,
+        "coded_accuracy_percent": 70.6,
+        "task_gain_retained_percent": 82.2,
+        "test_nll_gain_retained_percent": 144
+      },
+      {
+        "model": "Qwen",
+        "task": "GSM8K",
+        "raw_accuracy_percent": 83.7,
+        "coded_accuracy_percent": 83.2,
+        "task_gain_retained_percent": 91.4
+      },
+      {
+        "model": "Qwen",
+        "task": "XBRL",
+        "raw_accuracy_percent": 84.4,
+        "coded_accuracy_percent": 79.8,
+        "task_gain_retained_percent": 93.7
+      }
+    ],
+    "scope": "Five per-case numerical summaries supplied within the nine-configuration study. Four per-case summaries and numerical CI endpoints were not supplied."
+  },
+  "accuracy_selected_exploration": {
+    "calibration_examples": 256,
+    "scope": "Calibration examples disjoint from test; NLL and accuracy calibration distributions differ on GSM8K.",
+    "reported_cases": [
+      {
+        "model": "Mistral",
+        "task": "GSM8K",
+        "nll_selected_rate": 0.649,
+        "accuracy_selected_rate": 1.507,
+        "task_gain_retained_percent": 95.3
+      },
+      {
+        "model": "Mistral",
+        "task": "XBRL",
+        "nll_selected_rate": 0.335,
+        "accuracy_selected_rate": 0.398,
+        "task_gain_retained_percent": 88.7
+      },
+      {
+        "model": "Llama",
+        "task": "XBRL",
+        "nll_selected_rate": 0.398,
+        "accuracy_selected_rate": 0.523,
+        "task_gain_retained_percent": 95.6
+      },
+      {
+        "model": "Qwen",
+        "task": "GSM8K",
+        "nll_selected_rate": 0.396,
+        "accuracy_selected_rate": null,
+        "outcome": "Threshold not reached"
+      }
+    ]
+  },
+  "prediction": {
+    "units": "RMSE in bits/value",
+    "scope": "Complementary post-training evaluations: new adapters, other calibration examples, and reparameterizations.",
+    "cohorts": [
+      {
+        "label": "New adapters",
+        "cases": 29,
+        "interpolated_best": 0.0817,
+        "interpolated_raw": 0.0706,
+        "first_file_raw": 0.1347
+      },
+      {
+        "label": "Other calibration examples",
+        "cases": 29,
+        "interpolated_best": 0.09
+      },
+      {
+        "label": "Reparameterizations",
+        "cases": 90,
+        "interpolated_best": 0.0942,
+        "interpolated_raw": 0.0861,
+        "first_file_raw": 0.1796
+      }
+    ]
+  }
+}

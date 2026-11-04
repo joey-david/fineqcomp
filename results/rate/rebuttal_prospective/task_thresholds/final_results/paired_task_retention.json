@@ -1,0 +1,137 @@
+{
+  "status": "four completed checkpoints verified",
+  "draws": 30000,
+  "seed": 20261108,
+  "reference": "raw task gain, paired base/raw/decoded same examples",
+  "rows": [
+    {
+      "arm": "qwen_math",
+      "examples": 1319,
+      "scores": {
+        "base": 0.6209249431387415,
+        "loss90": 0.7285822592873389,
+        "loss95": 0.7528430629264594,
+        "raw": 0.7498104624715694
+      },
+      "retained_task_gain": {
+        "base": 0.0,
+        "loss90": 0.8352941176470589,
+        "loss95": 1.0235294117647058,
+        "raw": 1.0
+      },
+      "paired_retained_task_gain_ci95": {
+        "loss90": [
+          0.6851826273787599,
+          1.0
+        ],
+        "loss95": [
+          0.8830409356725146,
+          1.1908457723537695
+        ]
+      },
+      "raw_gain_ci95": [
+        0.10159211523881728,
+        0.15617892342683848
+      ],
+      "invalid_reference_draws": 0,
+      "points_and_ids_verified": true
+    },
+    {
+      "arm": "mistral_default",
+      "examples": 1319,
+      "scores": {
+        "base": 0.15921152388172857,
+        "loss90": 0.530705079605762,
+        "loss95": 0.5579984836997726,
+        "raw": 0.5739196360879454
+      },
+      "retained_task_gain": {
+        "base": 0.0,
+        "loss90": 0.8957952468007314,
+        "loss95": 0.9616087751371116,
+        "raw": 1.0
+      },
+      "paired_retained_task_gain_ci95": {
+        "loss90": [
+          0.833904109589041,
+          0.9610142781195412
+        ],
+        "loss95": [
+          0.9001782531194297,
+          1.0260005576208175
+        ]
+      },
+      "raw_gain_ci95": [
+        0.3843821076573162,
+        0.444275966641395
+      ],
+      "invalid_reference_draws": 0,
+      "points_and_ids_verified": true
+    },
+    {
+      "arm": "mistral_rotated",
+      "examples": 1319,
+      "scores": {
+        "base": 0.15921152388172857,
+        "loss90": 0.5193328278999242,
+        "loss95": 0.5640636846095527,
+        "raw": 0.6118271417740713
+      },
+      "retained_task_gain": {
+        "base": 0.0,
+        "loss90": 0.7956448911222781,
+        "loss95": 0.8944723618090452,
+        "raw": 1.0
+      },
+      "paired_retained_task_gain_ci95": {
+        "loss90": [
+          0.7379756390461484,
+          0.8533573998288517
+        ],
+        "loss95": [
+          0.8388704318936878,
+          0.9518077292558941
+        ]
+      },
+      "raw_gain_ci95": [
+        0.422289613343442,
+        0.4829416224412434
+      ],
+      "invalid_reference_draws": 0,
+      "points_and_ids_verified": true
+    },
+    {
+      "arm": "mistral_conditioned",
+      "examples": 1319,
+      "scores": {
+        "base": 0.15921152388172857,
+        "loss90": 0.535253980288097,
+        "loss95": 0.555724033358605,
+        "raw": 0.5860500379075056
+      },
+      "retained_task_gain": {
+        "base": 0.0,
+        "loss90": 0.8809946714031972,
+        "loss95": 0.9289520426287745,
+        "raw": 1.0
+      },
+      "paired_retained_task_gain_ci95": {
+        "loss90": [
+          0.8214285714285716,
+          0.9437609841827769
+        ],
+        "loss95": [
+          0.8707964601769913,
+          0.9893243174908188
+        ]
+      },
+      "raw_gain_ci95": [
+        0.39727065959059893,
+        0.45716451857467777
+      ],
+      "invalid_reference_draws": 0,
+      "points_and_ids_verified": true
+    }
+  ],
+  "boundary": "Single seed, two receivers and correlated initialization variants. Exact loss-selected files; previous task anchors already exposed. No automatic equivalence between loss-gain and task-gain retention."
+}

@@ -1,0 +1,82 @@
+{
+  "locked_at_utc": "2026-11-06T14:00:23.372523+00:00",
+  "scope": "Batch 1; locked after execution-only pilots began, before full measurement jobs start. Pilot outcomes cannot select the rule or task anchors.",
+  "jobs": {
+    "setup": 2061493,
+    "smoke": 2061997,
+    "measurement_array": 2061400
+  },
+  "rule": "alpha90 / binary_projection; scripts/analysis/adapter_spectrum_score.py:attenuation_estimate; no coefficient fit on the new runs",
+  "prediction_order": "Fit with fp16 reference only; save prediction.json exclusively before evaluating low-bit codecs. Keep the frozen profile hash and prediction time.",
+  "primary_population": [
+    "init-math__mistral-v03-7b-base__panel-math__all-linear-r16-conditioned__s11__e84855f003",
+    "init-math__mistral-v03-7b-base__panel-math__all-linear-r16-rotated__s11__426416cdbd",
+    "init-math__mistral-v03-7b-base__panel-math__all-linear-r16__s11__264adf0bc6",
+    "scale-code__qwen25-3b-base__kind-code__all-linear-r16__s11__9f3cbca1af",
+    "scale-math__qwen25-3b-base__panel-math__all-linear-r16__s11__9d3d065386",
+    "scale-xbrl__qwen25-3b-base__xbrl-tags__all-linear-r16__s11__c8dcc909f6"
+  ],
+  "primary_gate": {
+    "metric": "RMSE in file bits per value",
+    "target": "interpolated 90% of max(raw gain, best decoded gain)",
+    "threshold": 0.1
+  },
+  "additional_targets": [
+    "raw-gain 90% crossing",
+    "independent calibration rows excluding the 64-row probe and duplicate prompt/response pairs",
+    "first feasible actual file; report its retention separately"
+  ],
+  "cohorts": "Six new checkpoints, two receiver models, three corpora. Initialization comparison has one seed. Also report the original G1 subset excluding default initialization separately; do not select a cohort after seeing scores.",
+  "task_anchors": [
+    "sub0_08_16",
+    "binary",
+    "uniform2"
+  ],
+  "task_comparison": "Report raw and decoded task gains against the same frozen baseline at all fixed anchors; do not select a codec on test scores. Loss retention is not assumed to guarantee task retention.",
+  "failure_handling": "Retain screened-out, no-learning, unbracketed, failed, and unfinished cases with their reasons; exclude none silently.",
+  "gauge_comparison": "identity; diagonal-k100; three permutations; three orthogonal rotations; two condition-10 transforms; balanced SVD. Preserve raw-gain shifts and update drift.",
+  "claim_limits": "Post-training prediction; not pretraining prediction. Two receivers do not establish broad transfer. All negative results keep rebuttal status at or below 5.5.",
+  "runtime_observed": {
+    "torch": "2.13.0",
+    "transformers": "5.14.1",
+    "peft": "0.20.0",
+    "module": "arch/h100 pytorch-gpu/py3/2.13.0"
+  },
+  "source_sha256": {
+    "configs/rate/rebuttal_prospective.yaml": "26c8c898c6dfe946ee7ce9e02ee9da262a28a4f90b6cc4c5c0dc69884de4afa3",
+    "scripts/analysis/adapter_spectrum_profile.py": "b25e5a9859cdddc3512e540cca7fa87782ba69a5d5946fdc1ea6872a19d112fe",
+    "scripts/analysis/adapter_spectrum_score.py": "25d328a43c6cae205521e04cda5fcca0239589d5ff0843527056b7ea6af3f387",
+    "src/fineqcomp/__init__.py": "bfd5257de7c5608391ac3d1bfe55c5e68d44a0c0f971ee9050b883c366a54d6c",
+    "src/fineqcomp/__main__.py": "b488ee8cd76ccfec547a95e242ca23a0ac7be0b7eff8b01f1774da948620767f",
+    "src/fineqcomp/adapters.py": "556ae3c32f859796bf7b9819ac60e6bdc68aba6e7cdcc89193481cc90a1980b4",
+    "src/fineqcomp/analysis.py": "e0543438c969bc54c52746bb8ede1d3369691fdf690d63f32fca23b6810e307c",
+    "src/fineqcomp/artifacts.py": "489aefbc04867f673fcc5d620c837bea965dc5cfd66167a8d5d3bfcb5c64bace",
+    "src/fineqcomp/campaign.py": "f9b51f27c4f560611c0711f9c0ccf22b1f3bedffe20f675eb448f329dd1a9c11",
+    "src/fineqcomp/cli.py": "1cd8c70932934728fc82fdee2b39af4863216a33e5b42c35c3462246401e3ebf",
+    "src/fineqcomp/codec.py": "18969e9332c49ea862e581d48b322a7f6b677cbc2070800869023740db774257",
+    "src/fineqcomp/config.py": "8420da1a53921f9570b44a1c67ae64ef4bd821ba631df837790d61e697f33848",
+    "src/fineqcomp/data.py": "3dc47762b9a5f338a0774ee0c940ebc79f99cd2d18c5e0aaadc5309cbcea7aa3",
+    "src/fineqcomp/dataset_info.py": "cba75241480486af5634a8b102fcf539d9a7799f0db2b3a1fa74db304f6007d8",
+    "src/fineqcomp/evaluation.py": "2c1e8bb366c68db21046c98364d6b1dafd291062ef6e49399ae64581f7bbf552",
+    "src/fineqcomp/figures.py": "08898e76b41037355a1a02fe96cbf50f6dfa8ef367349c07f8f29f27478601c0",
+    "src/fineqcomp/modeling.py": "168d7cc825788fb4228de982f5c2ea55656a442bddf7dbcb12cbb16a21323485",
+    "src/fineqcomp/preflight.py": "fc36803e733f84ebba35497dd6bf81772776173fd0ca44581aeeabfae9e2e296",
+    "src/fineqcomp/rstar.py": "655de2aef11df5a06bae10e987a51af69a57f4a88c098237f1fd16f041119523",
+    "src/fineqcomp/runner.py": "b78a1d13ef5d66c5a28ff8de98af00eed355f6b0e241e1eda2d57c743b3b92f9",
+    "src/fineqcomp/sandbox.py": "6342edf880f1c12e11654fd50907af8cd8f55cd0e663b49bf89534bcc25c6eb6",
+    "src/fineqcomp/studies/__init__.py": "356a2516570ee34af887b9e0a61b7de9fa5f2876eb83732d45389ba6cd0ed577",
+    "src/fineqcomp/studies/behavioral_trajectory.py": "6a6cadc8edafccb44e9ccc7f37b947d2833325d2d16e663c5fb89019a4eabbd0",
+    "src/fineqcomp/studies/denoise_vs_shrinkage.py": "3452004351161a3b9aa4b5a4bdd3027a8a84a27811224d3da31d1657b94b973a",
+    "src/fineqcomp/studies/generalisation.py": "9866f4c9fdfe24e6e3c2237cb35427d484df2d2cca49a8ece525876715d546e9",
+    "src/fineqcomp/studies/information_scaling.py": "f7a41b3330b62f9d4d944c62ed6ab8d1777dfebaca18c9923364ab63297a2037",
+    "src/fineqcomp/studies/layer_profile.py": "e6f1316037f14c03ada2aa3082718ec0b0f17e0ba63724d03d39297a7b30768a",
+    "src/fineqcomp/studies/matched_budget.py": "92da30808c4eeca6012996779849146f23605cb4d73777f61ff03261495ea28a",
+    "src/fineqcomp/studies/pareto.py": "d9f0d121f7592cf6087fa078398ea5e4123d2e095418fe47b7a089ad019bfd35",
+    "src/fineqcomp/studies/rank_frontier.py": "3529c66b3b5c1343655051330bacd0473d7a1b7b9dbaee14fd8158b0079c86eb",
+    "src/fineqcomp/studies/relative_info.py": "b0c50f9086f4b7ddc8361df78dfc287ef9ae4abbbdae7a46f3b3c94f87a4dd3f",
+    "src/fineqcomp/studies/relative_validation.py": "fab867c1ee3bc3ef1cabfbfa271be550da2e0b80fb3511078b53f3a62f58c851",
+    "src/fineqcomp/studies/spectral_transfer.py": "c7d263c5eb5470c3adf73eb46fe539f4c1c8225d8facc395c991c4f3127ef201",
+    "src/fineqcomp/training.py": "d1892f62b1415ce979348f5880e3f742e4fced8fb9cdc88d5dff7ec5a5949ce2"
+  },
+  "pilot_contract_fix": "Before full measurement: persist pilot_rows in runner metrics and reuse it in the rank frontier; full runs keep pilot_rows=None. The first pilot frontier used 256 rows against a four-row baseline; retain it as invalid execution output and rerun with the same four rows. Targets, cohorts, task anchors and the frozen prediction rule are unchanged."
+}

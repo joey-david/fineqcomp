@@ -1,0 +1,35 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local runs, prepared corpora, checkpoints, and render scratch.
+.cache/
+.hf_cache/
+.claude/
+logs/
+prepared/
+runs/
+remote_logs/
+remote_results/
+tmp/
+incoming/
+
+# LaTeX build output. Paper source, bibliography, and figures belong in Git.
+paper/manuscript/.latex-build/
+paper/manuscript/main.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz

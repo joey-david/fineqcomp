@@ -1,0 +1,237 @@
+# Rebuttal batch 1: six new adapters; fixed task-score anchors, no test-based selection.
+# Mistral-v0.3 is a new receiver, not a reproduction of the paper's v0.1 cells.
+# Reuses the reparameterization design and frozen alpha90/gamma rule.
+version: 1
+information_rows: 256
+evaluation_batch_size: 32
+codecs:
+  fp16:
+    method: uniform
+    bits: 16
+    score_task: false
+  uniform2:
+    method: uniform
+    bits: 2
+    score_task: true
+  blend1_50:
+    method: uniform
+    bits: 1
+    blend: 0.5
+    score_task: false
+  binary:
+    method: uniform
+    bits: 1
+    score_task: true
+  sub0_14_16:
+    method: uniform
+    bits: 0
+    blend: 0.875
+    score_task: false
+  sub0_12_16:
+    method: uniform
+    bits: 0
+    blend: 0.75
+    score_task: false
+  sub0_10_16:
+    method: uniform
+    bits: 0
+    blend: 0.625
+    score_task: false
+  sub0_08_16:
+    method: uniform
+    bits: 0
+    blend: 0.5
+    score_task: true
+  sub0_06_16:
+    method: uniform
+    bits: 0
+    blend: 0.375
+    score_task: false
+  sub0_05_16:
+    method: uniform
+    bits: 0
+    blend: 0.3125
+    score_task: false
+  sub0_04_16:
+    method: uniform
+    bits: 0
+    blend: 0.25
+    score_task: false
+  sub0_03_16:
+    method: uniform
+    bits: 0
+    blend: 0.1875
+    score_task: false
+  sub0_02_16:
+    method: uniform
+    bits: 0
+    blend: 0.125
+    score_task: false
+  sub0_01_16:
+    method: uniform
+    bits: 0
+    blend: 0.0625
+    score_task: false
+models:
+  qwen25_3b_base:
+    name: Qwen/Qwen2.5-3B
+    revision: main
+    backbone: nf4
+    chat: false
+  mistral_v03_7b_base:
+    name: mistralai/Mistral-7B-v0.3
+    revision: main
+    backbone: nf4
+    chat: false
+adapters:
+  all_linear_r16:
+    method: full_lora
+    rank: 16
+    target_modules: &id001
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+    last_n_layers: null
+    alpha: 32
+    dropout: 0.0
+  all_linear_r16_rotated:
+    method: full_lora
+    rank: 16
+    target_modules: *id001
+    last_n_layers: null
+    alpha: 32
+    dropout: 0.0
+    init: rotated
+  all_linear_r16_conditioned:
+    method: full_lora
+    rank: 16
+    target_modules: *id001
+    last_n_layers: null
+    alpha: 32
+    dropout: 0.0
+    init: conditioned
+    init_kappa: 10
+training:
+  panel_4ep:
+    epochs: 4
+    learning_rate: 0.0002
+    effective_batch_size: 16
+    micro_batch_size: 4
+    max_length: 1024
+    warmup_ratio: 0.03
+    weight_decay: 0.0
+    adam_beta1: 0.9
+    adam_beta2: 0.95
+    max_grad_norm: 1.0
+    eval_every_updates: 200
+datasets:
+  kind_code:
+    task_type: generative
+    train_source:
+      path: ise-uiuc/Magicoder-Evol-Instruct-110K
+      name: default
+      revision: b0079beaa0361d82412520b873715bee59cc7dd4
+      split: train
+      converter: magicoder
+    validation_rows: 256
+    train_rows: 8000
+    test_rows: 164
+    evaluations:
+    - key: humaneval
+      path: openai/openai_humaneval
+      name: openai_humaneval
+      revision: 7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544
+      split: test
+      converter: humaneval
+    screening_metric: pass_at_1
+    maximum_baseline_score: 0.75
+    minimum_validation_nll_gain_bits_per_token: 0.02
+  panel_math:
+    task_type: generative
+    train_source:
+      path: meta-math/MetaMathQA
+      name: default
+      revision: aa4f34d3d2d3231299b5b03d9b3e5a20da45aa18
+      split: train
+      converter: metamath
+    validation_rows: 256
+    train_rows: 8000
+    test_rows: 1319
+    evaluations:
+    - key: gsm8k
+      path: openai/gsm8k
+      name: main
+      revision: 740312add88f781978c0658806c59bc2815b9866
+      split: test
+      converter: gsm8k
+    screening_metric: exact_match
+    maximum_baseline_score: 0.8
+    minimum_validation_nll_gain_bits_per_token: 0.02
+  xbrl_tags:
+    task_type: generative
+    train_source:
+      path: wangd12/XBRL_analysis
+      name: tags
+      revision: 6ee79f739a6c51d4ec39921693ee3d7e0cd54c17
+      split: train
+      converter: xbrl_tags
+    validation_rows: 256
+    train_rows: 8000
+    test_rows: 500
+    evaluations:
+    - key: xbrl_tags
+      path: wangd12/XBRL_analysis
+      name: tags
+      revision: 6ee79f739a6c51d4ec39921693ee3d7e0cd54c17
+      split: test
+      converter: xbrl_tags
+    screening_metric: exact_match
+    maximum_baseline_score: 0.8
+    minimum_validation_nll_gain_bits_per_token: 0.02
+studies:
+  init_math:
+    kind: natural
+    models:
+    - mistral_v03_7b_base
+    datasets:
+    - panel_math
+    seeds:
+    - 11
+    adapters:
+    - all_linear_r16
+    - all_linear_r16_rotated
+    - all_linear_r16_conditioned
+    training: panel_4ep
+  scale_code:
+    kind: natural
+    models:
+    - qwen25_3b_base
+    datasets:
+    - kind_code
+    seeds: &id002
+    - 11
+    adapters: &id003
+    - all_linear_r16
+    training: panel_4ep
+  scale_math:
+    kind: natural
+    models:
+    - qwen25_3b_base
+    datasets:
+    - panel_math
+    seeds: *id002
+    adapters: *id003
+    training: panel_4ep
+  scale_xbrl:
+    kind: natural
+    models:
+    - qwen25_3b_base
+    datasets:
+    - xbrl_tags
+    seeds: *id002
+    adapters: *id003
+    training: panel_4ep

@@ -1,0 +1,198 @@
+{
+ "resolved_at_95": {
+  "corpus_within_receiver|interpolated|raw|0.5": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|interpolated|raw|0.5": [
+   54,
+   57
+  ],
+  "corpus_order_reversal|interpolated|raw|0.5": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|raw|0.5": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|raw|0.5": [
+   49,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|raw|0.5": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|interpolated|best_decoded|0.5": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|interpolated|best_decoded|0.5": [
+   54,
+   57
+  ],
+  "corpus_order_reversal|interpolated|best_decoded|0.5": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|best_decoded|0.5": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|best_decoded|0.5": [
+   49,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|best_decoded|0.5": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|interpolated|raw|0.75": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|interpolated|raw|0.75": [
+   54,
+   57
+  ],
+  "corpus_order_reversal|interpolated|raw|0.75": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|raw|0.75": [
+   18,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|raw|0.75": [
+   52,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|raw|0.75": [
+   46,
+   51
+  ],
+  "corpus_within_receiver|interpolated|best_decoded|0.75": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|interpolated|best_decoded|0.75": [
+   54,
+   57
+  ],
+  "corpus_order_reversal|interpolated|best_decoded|0.75": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|best_decoded|0.75": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|best_decoded|0.75": [
+   51,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|best_decoded|0.75": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|interpolated|raw|0.9": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|interpolated|raw|0.9": [
+   56,
+   57
+  ],
+  "corpus_order_reversal|interpolated|raw|0.9": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|raw|0.9": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|raw|0.9": [
+   51,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|raw|0.9": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|interpolated|best_decoded|0.9": [
+   18,
+   19
+  ],
+  "receiver_within_corpus|interpolated|best_decoded|0.9": [
+   55,
+   57
+  ],
+  "corpus_order_reversal|interpolated|best_decoded|0.9": [
+   46,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|best_decoded|0.9": [
+   17,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|best_decoded|0.9": [
+   52,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|best_decoded|0.9": [
+   41,
+   51
+  ],
+  "corpus_within_receiver|interpolated|raw|0.95": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|interpolated|raw|0.95": [
+   51,
+   57
+  ],
+  "corpus_order_reversal|interpolated|raw|0.95": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|raw|0.95": [
+   19,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|raw|0.95": [
+   49,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|raw|0.95": [
+   51,
+   51
+  ],
+  "corpus_within_receiver|interpolated|best_decoded|0.95": [
+   18,
+   19
+  ],
+  "receiver_within_corpus|interpolated|best_decoded|0.95": [
+   53,
+   57
+  ],
+  "corpus_order_reversal|interpolated|best_decoded|0.95": [
+   46,
+   51
+  ],
+  "corpus_within_receiver|first_measured_file|best_decoded|0.95": [
+   17,
+   19
+  ],
+  "receiver_within_corpus|first_measured_file|best_decoded|0.95": [
+   44,
+   57
+  ],
+  "corpus_order_reversal|first_measured_file|best_decoded|0.95": [
+   41,
+   51
+  ]
+ },
+ "reproduction_failures": 54,
+ "source": "panel_report.json (native re-audit)"
+}

@@ -1,0 +1,54 @@
+{
+  "evaluated_successful_checkpoints": 6,
+  "original_evaluated": 4,
+  "original_attempts": 6,
+  "original_numerical_failures_retained": 2,
+  "numerical_followups": 2,
+  "rmse": 0.07987879675452052,
+  "independent_target_rmse": 0.08579370235228587,
+  "rows": [
+    {
+      "run_id": "init-math__mistral-v03-7b-base__panel-math__all-linear-r16-conditioned__s11__e84855f003",
+      "population": "original",
+      "prediction": 0.6576411705969936,
+      "observed": 0.787763320346805,
+      "independent": 0.8023259938876814
+    },
+    {
+      "run_id": "init-math__mistral-v03-7b-base__panel-math__all-linear-r16-rotated__s11__426416cdbd",
+      "population": "original",
+      "prediction": 0.6897900951485795,
+      "observed": 0.7644351442060845,
+      "independent": 0.767197204972827
+    },
+    {
+      "run_id": "init-math__mistral-v03-7b-base__panel-math__all-linear-r16__s11__264adf0bc6",
+      "population": "original",
+      "prediction": 0.6345291502403081,
+      "observed": 0.7183529909805865,
+      "independent": 0.7265279267435413
+    },
+    {
+      "run_id": "scale-xbrl__qwen25-3b-base__xbrl-tags__all-linear-r16__s11__c8dcc909f6",
+      "population": "original",
+      "prediction": 0.5630557920763574,
+      "observed": 0.6215618988418632,
+      "independent": 0.6186695278330917
+    },
+    {
+      "run_id": "scale-code__qwen25-3b-base__kind-code__all-linear-r16__s11__f6d9e3bbb8",
+      "population": "numerical follow-up",
+      "prediction": 0.9101467389915722,
+      "observed": 0.8438806888464132,
+      "independent": 0.8458964474979049
+    },
+    {
+      "run_id": "scale-math__qwen25-3b-base__panel-math__all-linear-r16__s11__b04872e709",
+      "population": "numerical follow-up",
+      "prediction": 0.6145463219756512,
+      "observed": 0.6451973515544641,
+      "independent": 0.6539548870084219
+    }
+  ],
+  "boundary": "All formulas fixed before target scoring. Descriptive joint score combines four original successes and two separately labelled numerical repairs; it is not a claim that the six original executions all succeeded. No pretraining prediction or new coefficient fit."
+}

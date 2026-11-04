@@ -1,0 +1,3136 @@
+{
+ "conventions": {
+  "interp_best": [
+   "interpolated",
+   "best"
+  ],
+  "interp_raw": [
+   "interpolated",
+   "raw"
+  ],
+  "file_best": [
+   "first_file",
+   "best"
+  ],
+  "file_raw": [
+   "first_file",
+   "raw"
+  ]
+ },
+ "by_convention": {
+  "interp_best@0.5": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.5252049871454374,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 63,
+   "orderings_majority_over_seed_pairs": 74,
+   "orderings_never_reversed": 65,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.44444444444444453
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.3333333333333333,
+     "seed_pair_reversed": 0.3333333333333334
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.2222222222222222
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.4444444444444444
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.2222222222222222
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.30940400758708236,
+    "gemma2_9b_base/panel_math": 0.25514462842041125,
+    "gemma2_9b_base/xbrl_tags": 0.11694935736113732,
+    "gemma2_9b_instruct/kind_code": 0.3387865161047913,
+    "gemma2_9b_instruct/panel_math": 0.2351432678099382,
+    "gemma2_9b_instruct/xbrl_tags": 0.0935864595542691,
+    "llama31_8b_base/kind_code": 0.3570728096035644,
+    "llama31_8b_base/panel_math": 0.3339863381524257,
+    "llama31_8b_base/xbrl_tags": 0.11851778717825438,
+    "mistral_7b_base/kind_code": 0.307569076694175,
+    "mistral_7b_base/panel_math": 0.26232361312285274,
+    "mistral_7b_base/xbrl_tags": 0.12325847278980827,
+    "qwen25_7b_base/kind_code": 0.35846627649076,
+    "qwen25_7b_base/panel_math": 0.13396702578478592,
+    "qwen25_7b_base/xbrl_tags": 0.16705341206072544,
+    "qwen25_math_7b_base/kind_code": 0.38060087637029066,
+    "qwen25_math_7b_base/panel_math": 0.3382942016247828,
+    "qwen25_math_7b_base/xbrl_tags": 0.19901890785870444,
+    "qwen3_8b_base/kind_code": 0.2272510865526324,
+    "qwen3_8b_base/xbrl_tags": 0.16616128404403385
+   }
+  },
+  "interp_best@0.75": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.6276139567152814,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 65,
+   "orderings_majority_over_seed_pairs": 75,
+   "orderings_never_reversed": 65,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.4444444444444445
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.3333333333333333
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.33333333333333337
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.11111111111111116
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.33333333333333337
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.5661961012233515,
+    "gemma2_9b_base/panel_math": 0.5076093114606756,
+    "gemma2_9b_base/xbrl_tags": 0.2152904243754569,
+    "gemma2_9b_instruct/kind_code": 0.6469590285269596,
+    "gemma2_9b_instruct/panel_math": 0.482946708467034,
+    "gemma2_9b_instruct/xbrl_tags": 0.16117641975733826,
+    "llama31_8b_base/kind_code": 0.676430174552349,
+    "llama31_8b_base/panel_math": 0.5864702650583147,
+    "llama31_8b_base/xbrl_tags": 0.21560454763093895,
+    "mistral_7b_base/kind_code": 0.6087398508475985,
+    "mistral_7b_base/panel_math": 0.4712818357602795,
+    "mistral_7b_base/xbrl_tags": 0.2104641632628584,
+    "qwen25_7b_base/kind_code": 0.49978773530163156,
+    "qwen25_7b_base/panel_math": 0.2431679194784876,
+    "qwen25_7b_base/xbrl_tags": 0.2946131102840829,
+    "qwen25_math_7b_base/kind_code": 0.6697016956343761,
+    "qwen25_math_7b_base/panel_math": 0.6389514190470917,
+    "qwen25_math_7b_base/xbrl_tags": 0.39361870657003245,
+    "qwen3_8b_base/kind_code": 0.47256061567175983,
+    "qwen3_8b_base/xbrl_tags": 0.31872986709073614
+   }
+  },
+  "interp_best@0.9": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.491096198155009,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 64,
+   "orderings_majority_over_seed_pairs": 76,
+   "orderings_never_reversed": 64,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.4444444444444444
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.2222222222222222
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.4444444444444444
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.11111111111111116
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen3_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.22222222222222227
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.8767918214519209,
+    "gemma2_9b_base/panel_math": 0.870312627292361,
+    "gemma2_9b_base/xbrl_tags": 0.3357431425618939,
+    "gemma2_9b_instruct/kind_code": 0.9909239063128354,
+    "gemma2_9b_instruct/panel_math": 0.8923958942425642,
+    "gemma2_9b_instruct/xbrl_tags": 0.28294291609034244,
+    "llama31_8b_base/kind_code": 1.0206290019481197,
+    "llama31_8b_base/panel_math": 0.9281160425394569,
+    "llama31_8b_base/xbrl_tags": 0.37520121288353053,
+    "mistral_7b_base/kind_code": 0.9015471227289509,
+    "mistral_7b_base/panel_math": 0.7462146828746862,
+    "mistral_7b_base/xbrl_tags": 0.36943164739792195,
+    "qwen25_7b_base/kind_code": 0.6703539929144758,
+    "qwen25_7b_base/panel_math": 0.41428446339595143,
+    "qwen25_7b_base/xbrl_tags": 0.4757406841418252,
+    "qwen25_math_7b_base/kind_code": 1.2811617713495742,
+    "qwen25_math_7b_base/panel_math": 1.0320224517203427,
+    "qwen25_math_7b_base/xbrl_tags": 0.6166606409204883,
+    "qwen3_8b_base/kind_code": 0.8677398655171515,
+    "qwen3_8b_base/xbrl_tags": 0.5334669160851582
+   }
+  },
+  "interp_best@0.95": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.388005999935851,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 62,
+   "orderings_majority_over_seed_pairs": 73,
+   "orderings_never_reversed": 63,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.7777777777777778,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.6666666666666667
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.4444444444444445
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.5555555555555556
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.2222222222222222
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.3333333333333333,
+     "seed_pair_reversed": 0.1111111111111111
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 1.1083610318812545,
+    "gemma2_9b_base/panel_math": 1.1335935258119065,
+    "gemma2_9b_base/xbrl_tags": 0.44684798493074185,
+    "gemma2_9b_instruct/kind_code": 1.3272959525947987,
+    "gemma2_9b_instruct/panel_math": 1.2090799696713679,
+    "gemma2_9b_instruct/xbrl_tags": 0.46281542465626585,
+    "llama31_8b_base/kind_code": 1.3574678316188447,
+    "llama31_8b_base/panel_math": 1.23691503353613,
+    "llama31_8b_base/xbrl_tags": 0.5037756091318596,
+    "mistral_7b_base/kind_code": 1.0925637824910879,
+    "mistral_7b_base/panel_math": 0.9523921579494908,
+    "mistral_7b_base/xbrl_tags": 0.46483130976907455,
+    "qwen25_7b_base/kind_code": 0.85476324115555,
+    "qwen25_7b_base/panel_math": 0.5652871074453927,
+    "qwen25_7b_base/xbrl_tags": 0.613846306086717,
+    "qwen25_math_7b_base/kind_code": 1.6750331615479095,
+    "qwen25_math_7b_base/panel_math": 1.3499090042659798,
+    "qwen25_math_7b_base/xbrl_tags": 0.7441107672588562,
+    "qwen3_8b_base/kind_code": 1.2655562079167915,
+    "qwen3_8b_base/xbrl_tags": 0.7025997250944714
+   }
+  },
+  "interp_raw@0.5": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.610241484040264,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 62,
+   "orderings_majority_over_seed_pairs": 74,
+   "orderings_never_reversed": 65,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.3333333333333333,
+     "seed_pair_reversed": 0.3333333333333334
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.3333333333333333,
+     "seed_pair_reversed": 0.3333333333333334
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.3333333333333333
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.4444444444444444
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.2222222222222222
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.29542415089302027,
+    "gemma2_9b_base/panel_math": 0.25162271366317923,
+    "gemma2_9b_base/xbrl_tags": 0.11694935736113732,
+    "gemma2_9b_instruct/kind_code": 0.3379233844455838,
+    "gemma2_9b_instruct/panel_math": 0.23470987039642188,
+    "gemma2_9b_instruct/xbrl_tags": 0.0935864595542691,
+    "llama31_8b_base/kind_code": 0.3555869879744678,
+    "llama31_8b_base/panel_math": 0.331635808927705,
+    "llama31_8b_base/xbrl_tags": 0.11851778717825438,
+    "mistral_7b_base/kind_code": 0.2893275558031257,
+    "mistral_7b_base/panel_math": 0.25765219324339195,
+    "mistral_7b_base/xbrl_tags": 0.12325257621020153,
+    "qwen25_7b_base/kind_code": 0.3560656199285672,
+    "qwen25_7b_base/panel_math": 0.12940212715441834,
+    "qwen25_7b_base/xbrl_tags": 0.16705341206072544,
+    "qwen25_math_7b_base/kind_code": 0.38060087637029066,
+    "qwen25_math_7b_base/panel_math": 0.3377708004215159,
+    "qwen25_math_7b_base/xbrl_tags": 0.19901890785870444,
+    "qwen3_8b_base/kind_code": 0.2272510865526324,
+    "qwen3_8b_base/xbrl_tags": 0.16616128404403385
+   }
+  },
+  "interp_raw@0.75": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.8000374003944786,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 62,
+   "orderings_majority_over_seed_pairs": 74,
+   "orderings_never_reversed": 64,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.4444444444444445
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.33333333333333337
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.22222222222222227
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.33333333333333337
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.33333333333333337
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.52969464522017,
+    "gemma2_9b_base/panel_math": 0.4955058951652043,
+    "gemma2_9b_base/xbrl_tags": 0.2152904243754569,
+    "gemma2_9b_instruct/kind_code": 0.6441256068423165,
+    "gemma2_9b_instruct/panel_math": 0.4811143321922072,
+    "gemma2_9b_instruct/xbrl_tags": 0.16117641975733826,
+    "llama31_8b_base/kind_code": 0.6723873979068499,
+    "llama31_8b_base/panel_math": 0.5790515599687667,
+    "llama31_8b_base/xbrl_tags": 0.21560454763093895,
+    "mistral_7b_base/kind_code": 0.5659322457417707,
+    "mistral_7b_base/panel_math": 0.4564187147659899,
+    "mistral_7b_base/xbrl_tags": 0.21045322154072643,
+    "qwen25_7b_base/kind_code": 0.4944995312194492,
+    "qwen25_7b_base/panel_math": 0.22758653091890416,
+    "qwen25_7b_base/xbrl_tags": 0.2946131102840829,
+    "qwen25_math_7b_base/kind_code": 0.6697016956343761,
+    "qwen25_math_7b_base/panel_math": 0.637250798398966,
+    "qwen25_math_7b_base/xbrl_tags": 0.39361870657003245,
+    "qwen3_8b_base/kind_code": 0.47256061567175983,
+    "qwen3_8b_base/xbrl_tags": 0.31872986709073614
+   }
+  },
+  "interp_raw@0.9": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.8593130042264625,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 67,
+   "orderings_majority_over_seed_pairs": 76,
+   "orderings_never_reversed": 67,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.3333333333333333,
+     "seed_pair_reversed": 0.1111111111111111
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.5555555555555556,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.4444444444444444
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.22222222222222227
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.11111111111111116
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.6666666666666666,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.33333333333333337
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.7906609897571019,
+    "gemma2_9b_base/panel_math": 0.8347289454369179,
+    "gemma2_9b_base/xbrl_tags": 0.3357431425618939,
+    "gemma2_9b_instruct/kind_code": 0.9844928220839518,
+    "gemma2_9b_instruct/panel_math": 0.886998642738877,
+    "gemma2_9b_instruct/xbrl_tags": 0.28294291609034244,
+    "llama31_8b_base/kind_code": 1.011928135324236,
+    "llama31_8b_base/panel_math": 0.9075647318278971,
+    "llama31_8b_base/xbrl_tags": 0.37520121288353053,
+    "mistral_7b_base/kind_code": 0.8142975975986507,
+    "mistral_7b_base/panel_math": 0.6968708224505549,
+    "mistral_7b_base/xbrl_tags": 0.3693768774215827,
+    "qwen25_7b_base/kind_code": 0.6500988898005796,
+    "qwen25_7b_base/panel_math": 0.3593435029913914,
+    "qwen25_7b_base/xbrl_tags": 0.4757406841418252,
+    "qwen25_math_7b_base/kind_code": 1.2811617713495742,
+    "qwen25_math_7b_base/panel_math": 1.0274755510875762,
+    "qwen25_math_7b_base/xbrl_tags": 0.6166606409204883,
+    "qwen3_8b_base/kind_code": 0.8677398655171515,
+    "qwen3_8b_base/xbrl_tags": 0.5334669160851582
+   }
+  },
+  "interp_raw@0.95": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.8894953476265863,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 62,
+   "orderings_majority_over_seed_pairs": 70,
+   "orderings_never_reversed": 63,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.6666666666666667
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.4444444444444445
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.1111111111111111,
+     "seed_pair_reversed": 0.4444444444444445
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.3333333333333333,
+     "seed_pair_reversed": 0.22222222222222227
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.4444444444444444,
+     "seed_pair_ties": 0.2222222222222222,
+     "seed_pair_reversed": 0.33333333333333337
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.9305960215197517,
+    "gemma2_9b_base/panel_math": 1.0403693558709575,
+    "gemma2_9b_base/xbrl_tags": 0.44684798493074185,
+    "gemma2_9b_instruct/kind_code": 1.3097662924068507,
+    "gemma2_9b_instruct/panel_math": 1.195474994406117,
+    "gemma2_9b_instruct/xbrl_tags": 0.46281542465626585,
+    "llama31_8b_base/kind_code": 1.3368129266340933,
+    "llama31_8b_base/panel_math": 1.1850260669587833,
+    "llama31_8b_base/xbrl_tags": 0.5037756091318596,
+    "mistral_7b_base/kind_code": 0.9320070319252993,
+    "mistral_7b_base/panel_math": 0.8660039053921774,
+    "mistral_7b_base/xbrl_tags": 0.4646827794121304,
+    "qwen25_7b_base/kind_code": 0.806356386172391,
+    "qwen25_7b_base/panel_math": 0.4635423863374693,
+    "qwen25_7b_base/xbrl_tags": 0.613846306086717,
+    "qwen25_math_7b_base/kind_code": 1.6750331615479095,
+    "qwen25_math_7b_base/panel_math": 1.3394035687498433,
+    "qwen25_math_7b_base/xbrl_tags": 0.7441107672588562,
+    "qwen3_8b_base/kind_code": 1.2655562079167915,
+    "qwen3_8b_base/xbrl_tags": 0.7025997250944714
+   }
+  },
+  "file_best@0.5": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.432697641500411,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 54,
+   "orderings_majority_over_seed_pairs": 59,
+   "orderings_never_reversed": 68,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.33581694769866544,
+    "gemma2_9b_base/panel_math": 0.2730139378601759,
+    "gemma2_9b_base/xbrl_tags": 0.14748789145435245,
+    "gemma2_9b_instruct/kind_code": 0.35672679866798096,
+    "gemma2_9b_instruct/panel_math": 0.2730120125777222,
+    "gemma2_9b_instruct/xbrl_tags": 0.1474884838489536,
+    "llama31_8b_base/kind_code": 0.398080571492513,
+    "llama31_8b_base/panel_math": 0.3562629699707031,
+    "llama31_8b_base/xbrl_tags": 0.14711380004882812,
+    "mistral_7b_base/kind_code": 0.33534851074218747,
+    "mistral_7b_base/panel_math": 0.27254581451416016,
+    "mistral_7b_base/xbrl_tags": 0.14711380004882812,
+    "qwen25_7b_base/kind_code": 0.3959647174521442,
+    "qwen25_7b_base/panel_math": 0.14503895152698865,
+    "qwen25_7b_base/xbrl_tags": 0.20775151768804112,
+    "qwen25_math_7b_base/kind_code": 0.3954874674479167,
+    "qwen25_math_7b_base/panel_math": 0.3528359153053977,
+    "qwen25_math_7b_base/xbrl_tags": 0.20767997972892993,
+    "qwen3_8b_base/kind_code": 0.27433732560685686,
+    "qwen3_8b_base/xbrl_tags": 0.21152121359640894
+   }
+  },
+  "file_best@0.75": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.5295684783941255,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 55,
+   "orderings_majority_over_seed_pairs": 62,
+   "orderings_never_reversed": 61,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.6493474181073703,
+    "gemma2_9b_base/panel_math": 0.5239494770340462,
+    "gemma2_9b_base/xbrl_tags": 0.2520990021705338,
+    "gemma2_9b_instruct/kind_code": 0.6911421407403194,
+    "gemma2_9b_instruct/panel_math": 0.5239398999879942,
+    "gemma2_9b_instruct/xbrl_tags": 0.21027001938315135,
+    "llama31_8b_base/kind_code": 0.7742556889851887,
+    "llama31_8b_base/panel_math": 0.6488842646280925,
+    "llama31_8b_base/xbrl_tags": 0.23072026570638018,
+    "mistral_7b_base/kind_code": 0.6488583246866861,
+    "mistral_7b_base/panel_math": 0.5234612147013347,
+    "mistral_7b_base/xbrl_tags": 0.2307229995727539,
+    "qwen25_7b_base/kind_code": 0.5631270635695684,
+    "qwen25_7b_base/panel_math": 0.27048125824370944,
+    "qwen25_7b_base/xbrl_tags": 0.3331722243007644,
+    "qwen25_math_7b_base/kind_code": 0.7704238561324743,
+    "qwen25_math_7b_base/panel_math": 0.6842008648496686,
+    "qwen25_math_7b_base/xbrl_tags": 0.43697829473586314,
+    "qwen3_8b_base/kind_code": 0.5252122850389451,
+    "qwen3_8b_base/xbrl_tags": 0.3370156044716592
+   }
+  },
+  "file_best@0.9": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.448040238660493,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 44,
+   "orderings_majority_over_seed_pairs": 65,
+   "orderings_never_reversed": 51,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen3_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.4444444444444444,
+     "seed_pair_reversed": 0.22222222222222232
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.9001339700390506,
+    "gemma2_9b_base/panel_math": 0.900134118137701,
+    "gemma2_9b_base/xbrl_tags": 0.3567262062733798,
+    "gemma2_9b_instruct/kind_code": 1.0229886129909767,
+    "gemma2_9b_instruct/panel_math": 0.9410458766176323,
+    "gemma2_9b_instruct/xbrl_tags": 0.2939487681351734,
+    "llama31_8b_base/kind_code": 1.1849488576253255,
+    "llama31_8b_base/panel_math": 1.0225411732991538,
+    "llama31_8b_base/xbrl_tags": 0.43985404968261715,
+    "mistral_7b_base/kind_code": 0.9815366744995117,
+    "mistral_7b_base/panel_math": 0.8159995396931966,
+    "mistral_7b_base/xbrl_tags": 0.39804306030273434,
+    "qwen25_7b_base/kind_code": 0.7302729619013798,
+    "qwen25_7b_base/panel_math": 0.479541134524655,
+    "qwen25_7b_base/xbrl_tags": 0.5211342155159294,
+    "qwen25_math_7b_base/kind_code": 1.5005357750566493,
+    "qwen25_math_7b_base/panel_math": 1.17393599340926,
+    "qwen25_math_7b_base/xbrl_tags": 0.6451497263722605,
+    "qwen3_8b_base/kind_code": 0.9419751783033034,
+    "qwen3_8b_base/xbrl_tags": 0.6082673249421297
+   }
+  },
+  "file_best@0.95": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.4689604549794164,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 37,
+   "orderings_majority_over_seed_pairs": 51,
+   "orderings_never_reversed": 53,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen3_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 1.510661868665327,
+    "gemma2_9b_base/panel_math": 1.5113104913873723,
+    "gemma2_9b_base/xbrl_tags": 0.5239489833718785,
+    "gemma2_9b_instruct/kind_code": 1.510436758716889,
+    "gemma2_9b_instruct/panel_math": 1.510923361515519,
+    "gemma2_9b_instruct/xbrl_tags": 0.503038490641745,
+    "llama31_8b_base/kind_code": 1.5098007202148438,
+    "llama31_8b_base/panel_math": 1.5067162195841473,
+    "llama31_8b_base/xbrl_tags": 0.5652097702026367,
+    "mistral_7b_base/kind_code": 1.509760602315267,
+    "mistral_7b_base/panel_math": 1.1430850982666014,
+    "mistral_7b_base/xbrl_tags": 0.5234357198079427,
+    "qwen25_7b_base/kind_code": 0.8974180675688244,
+    "qwen25_7b_base/panel_math": 0.604914479441457,
+    "qwen25_7b_base/xbrl_tags": 0.6463533872133725,
+    "qwen25_math_7b_base/kind_code": 1.9661866555482277,
+    "qwen25_math_7b_base/panel_math": 1.4935099283854167,
+    "qwen25_math_7b_base/xbrl_tags": 0.7698483157467533,
+    "qwen3_8b_base/kind_code": 1.5124085877870057,
+    "qwen3_8b_base/xbrl_tags": 0.7333063043512262
+   }
+  },
+  "file_raw@0.5": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.432697641500411,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 54,
+   "orderings_majority_over_seed_pairs": 59,
+   "orderings_never_reversed": 68,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.33581694769866544,
+    "gemma2_9b_base/panel_math": 0.2730139378601759,
+    "gemma2_9b_base/xbrl_tags": 0.14748789145435245,
+    "gemma2_9b_instruct/kind_code": 0.35672679866798096,
+    "gemma2_9b_instruct/panel_math": 0.2730120125777222,
+    "gemma2_9b_instruct/xbrl_tags": 0.1474884838489536,
+    "llama31_8b_base/kind_code": 0.398080571492513,
+    "llama31_8b_base/panel_math": 0.3562629699707031,
+    "llama31_8b_base/xbrl_tags": 0.14711380004882812,
+    "mistral_7b_base/kind_code": 0.33534851074218747,
+    "mistral_7b_base/panel_math": 0.27254581451416016,
+    "mistral_7b_base/xbrl_tags": 0.14711380004882812,
+    "qwen25_7b_base/kind_code": 0.3959647174521442,
+    "qwen25_7b_base/panel_math": 0.14503895152698865,
+    "qwen25_7b_base/xbrl_tags": 0.20775151768804112,
+    "qwen25_math_7b_base/kind_code": 0.3954874674479167,
+    "qwen25_math_7b_base/panel_math": 0.3528359153053977,
+    "qwen25_math_7b_base/xbrl_tags": 0.20767997972892993,
+    "qwen3_8b_base/kind_code": 0.27433732560685686,
+    "qwen3_8b_base/xbrl_tags": 0.21152121359640894
+   }
+  },
+  "file_raw@0.75": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.5295684783941255,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 55,
+   "orderings_majority_over_seed_pairs": 61,
+   "orderings_never_reversed": 61,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen25_math_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "qwen25_7b_base",
+      "kind_code"
+     ],
+     "b": [
+      "qwen3_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.5657486919927206,
+    "gemma2_9b_base/panel_math": 0.5239494770340462,
+    "gemma2_9b_base/xbrl_tags": 0.2520990021705338,
+    "gemma2_9b_instruct/kind_code": 0.6911421407403194,
+    "gemma2_9b_instruct/panel_math": 0.5239398999879942,
+    "gemma2_9b_instruct/xbrl_tags": 0.21027001938315135,
+    "llama31_8b_base/kind_code": 0.7742556889851887,
+    "llama31_8b_base/panel_math": 0.6488842646280925,
+    "llama31_8b_base/xbrl_tags": 0.23072026570638018,
+    "mistral_7b_base/kind_code": 0.6488583246866861,
+    "mistral_7b_base/panel_math": 0.5234612147013347,
+    "mistral_7b_base/xbrl_tags": 0.2307229995727539,
+    "qwen25_7b_base/kind_code": 0.5213399779744995,
+    "qwen25_7b_base/panel_math": 0.27048125824370944,
+    "qwen25_7b_base/xbrl_tags": 0.3331722243007644,
+    "qwen25_math_7b_base/kind_code": 0.7704238561324743,
+    "qwen25_math_7b_base/panel_math": 0.6842008648496686,
+    "qwen25_math_7b_base/xbrl_tags": 0.43697829473586314,
+    "qwen3_8b_base/kind_code": 0.5252122850389451,
+    "qwen3_8b_base/xbrl_tags": 0.3370156044716592
+   }
+  },
+  "file_raw@0.9": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.9647657990295277,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 48,
+   "orderings_majority_over_seed_pairs": 68,
+   "orderings_never_reversed": 55,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "kind_code"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "panel_math"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    },
+    {
+     "a": [
+      "gemma2_9b_base",
+      "xbrl_tags"
+     ],
+     "b": [
+      "mistral_7b_base",
+      "xbrl_tags"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.4444444444444444,
+     "seed_pair_reversed": 0.22222222222222232
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.3333333333333333,
+     "seed_pair_ties": 0.6666666666666666,
+     "seed_pair_reversed": 1.1102230246251565e-16
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.8583363347993126,
+    "gemma2_9b_base/panel_math": 0.900134118137701,
+    "gemma2_9b_base/xbrl_tags": 0.3567262062733798,
+    "gemma2_9b_instruct/kind_code": 1.0229886129909767,
+    "gemma2_9b_instruct/panel_math": 0.9410458766176323,
+    "gemma2_9b_instruct/xbrl_tags": 0.2939487681351734,
+    "llama31_8b_base/kind_code": 1.1849488576253255,
+    "llama31_8b_base/panel_math": 0.981578509012858,
+    "llama31_8b_base/xbrl_tags": 0.43985404968261715,
+    "mistral_7b_base/kind_code": 0.8996110916137695,
+    "mistral_7b_base/panel_math": 0.732423718770345,
+    "mistral_7b_base/xbrl_tags": 0.39804306030273434,
+    "qwen25_7b_base/kind_code": 0.7302729619013798,
+    "qwen25_7b_base/panel_math": 0.3959624715697714,
+    "qwen25_7b_base/xbrl_tags": 0.5211342155159294,
+    "qwen25_math_7b_base/kind_code": 1.5005357750566493,
+    "qwen25_math_7b_base/panel_math": 1.17393599340926,
+    "qwen25_math_7b_base/xbrl_tags": 0.6451497263722605,
+    "qwen3_8b_base/kind_code": 0.9419751783033034,
+    "qwen3_8b_base/xbrl_tags": 0.6082673249421297
+   }
+  },
+  "file_raw@0.95": {
+   "unreached_checkpoints": 0,
+   "xbrl_cheapest_receivers": 6,
+   "receivers": 7,
+   "cheapest": {
+    "gemma2_9b_base": "xbrl_tags",
+    "gemma2_9b_instruct": "xbrl_tags",
+    "llama31_8b_base": "xbrl_tags",
+    "mistral_7b_base": "xbrl_tags",
+    "qwen25_7b_base": "panel_math",
+    "qwen25_math_7b_base": "xbrl_tags",
+    "qwen3_8b_base": "xbrl_tags"
+   },
+   "math_ratio_qwen_math_over_qwen": 2.8648024436883803,
+   "ordering_pairs": 76,
+   "orderings_unanimous_over_seed_pairs": 45,
+   "orderings_majority_over_seed_pairs": 57,
+   "orderings_never_reversed": 54,
+   "corpus_vs_xbrl": {
+    "gemma2_9b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "gemma2_9b_instruct/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "llama31_8b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "mistral_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_7b_base/panel_math": {
+     "a_cheaper": true,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen25_math_7b_base/panel_math": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    },
+    "qwen3_8b_base/kind_code": {
+     "a_cheaper": false,
+     "seed_pair_agreement": 1.0,
+     "seed_pair_ties": 0.0,
+     "seed_pair_reversed": 0.0
+    }
+   },
+   "least_stable": [
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "kind_code"
+     ],
+     "b": [
+      "qwen3_8b_base",
+      "kind_code"
+     ],
+     "a_cheaper": true,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "gemma2_9b_instruct",
+      "panel_math"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    },
+    {
+     "a": [
+      "llama31_8b_base",
+      "kind_code"
+     ],
+     "b": [
+      "llama31_8b_base",
+      "panel_math"
+     ],
+     "a_cheaper": false,
+     "seed_pair_agreement": 0.0,
+     "seed_pair_ties": 1.0,
+     "seed_pair_reversed": 0.0
+    }
+   ],
+   "cell_means": {
+    "gemma2_9b_base/kind_code": 0.9820432854836468,
+    "gemma2_9b_base/panel_math": 1.348543360915226,
+    "gemma2_9b_base/xbrl_tags": 0.5239489833718785,
+    "gemma2_9b_instruct/kind_code": 1.510436758716889,
+    "gemma2_9b_instruct/panel_math": 1.510923361515519,
+    "gemma2_9b_instruct/xbrl_tags": 0.503038490641745,
+    "llama31_8b_base/kind_code": 1.5098007202148438,
+    "llama31_8b_base/panel_math": 1.5067162195841473,
+    "llama31_8b_base/xbrl_tags": 0.5652097702026367,
+    "mistral_7b_base/kind_code": 0.9815366744995117,
+    "mistral_7b_base/panel_math": 0.9405501047770182,
+    "mistral_7b_base/xbrl_tags": 0.5234357198079427,
+    "qwen25_7b_base/kind_code": 0.8556333599668561,
+    "qwen25_7b_base/panel_math": 0.5213308623342803,
+    "qwen25_7b_base/xbrl_tags": 0.6463533872133725,
+    "qwen25_math_7b_base/kind_code": 1.9661866555482277,
+    "qwen25_math_7b_base/panel_math": 1.4935099283854167,
+    "qwen25_math_7b_base/xbrl_tags": 0.7698483157467533,
+    "qwen3_8b_base/kind_code": 1.5124085877870057,
+    "qwen3_8b_base/xbrl_tags": 0.7333063043512262
+   }
+  }
+ },
+ "kendall_tau_between_conventions": {
+  "interp_best~interp_raw@0.5": 1.0,
+  "interp_best~file_best@0.5": 0.7757282939050969,
+  "interp_best~file_raw@0.5": 0.7757282939050969,
+  "interp_raw~file_best@0.5": 0.7757282939050969,
+  "interp_raw~file_raw@0.5": 0.7757282939050969,
+  "file_best~file_raw@0.5": 1.0,
+  "interp_best~interp_raw@0.75": 0.9894736842105263,
+  "interp_best~file_best@0.75": 0.9157894736842105,
+  "interp_best~file_raw@0.75": 0.9157894736842105,
+  "interp_raw~file_best@0.75": 0.9263157894736842,
+  "interp_raw~file_raw@0.75": 0.9263157894736842,
+  "file_best~file_raw@0.75": 0.9368421052631579,
+  "interp_best~interp_raw@0.9": 0.9157894736842105,
+  "interp_best~file_best@0.9": 0.9473684210526315,
+  "interp_best~file_raw@0.9": 0.8947368421052632,
+  "interp_raw~file_best@0.9": 0.9263157894736842,
+  "interp_raw~file_raw@0.9": 0.9789473684210527,
+  "file_best~file_raw@0.9": 0.9473684210526315,
+  "interp_best~interp_raw@0.95": 0.9473684210526315,
+  "interp_best~file_best@0.95": 0.7578947368421053,
+  "interp_best~file_raw@0.95": 0.8421052631578947,
+  "interp_raw~file_best@0.95": 0.7263157894736842,
+  "interp_raw~file_raw@0.95": 0.8526315789473684,
+  "file_best~file_raw@0.95": 0.8526315789473684
+ }
+}

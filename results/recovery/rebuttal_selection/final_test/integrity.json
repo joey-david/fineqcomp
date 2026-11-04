@@ -1,0 +1,37 @@
+{
+  "status": "complete and verified",
+  "conditions_per_dataset": 26,
+  "predictions": 47294,
+  "selected_record_unchanged": true,
+  "all_accuracies_recomputed": true,
+  "paired_primary_intervals_reproduced": true,
+  "gsm_symbolic_clusters": 100,
+  "gsm_symbolic_instances_per_cluster": 5,
+  "primary": [
+    {
+      "dataset": "gsm8k",
+      "coded_accuracy": 0.8294162244124337,
+      "coded_file_bytes": 403108,
+      "difference_vs_scalar_rank1": 0.0015163002274450887,
+      "paired_ci95_vs_scalar_rank1": [
+        -0.009855951478392721,
+        0.01288855193328279
+      ],
+      "coding_advantage_established": false
+    },
+    {
+      "dataset": "gsm_symbolic",
+      "coded_accuracy": 0.772,
+      "coded_file_bytes": 403108,
+      "difference_vs_scalar_rank1": 0.006000000000000005,
+      "paired_ci95_vs_scalar_rank1": [
+        -0.014,
+        0.026
+      ],
+      "coding_advantage_established": false
+    }
+  ],
+  "scope": "One saved Qwen2.5-7B corrupted/clean pair; no retraining. SVAMP search and selection are separate and source-disjoint from training. GSM8K and fixed GSM-Symbolic instances do not select conditions. Historical GSM8K exposure prevents a prospective-test claim.",
+  "interpretation": "Strong recovery above base on GSM8K; no established one-bit accuracy advantage over validation-tuned scalar rank 1. Failure to establish superiority does not prove zero effect.",
+  "summary_sha256": "9457eed8dbb324e1760bee9ff95cab3fc725298775914605695b135997405a7a"
+}

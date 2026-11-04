@@ -1,0 +1,29 @@
+{
+  "status": "complete and locally verified",
+  "conditions": 21,
+  "predictions": 38199,
+  "all_ids_and_scores_verified": true,
+  "primary_intervals_reproduced": true,
+  "comparisons": [
+    {
+      "dataset": "gsm8k",
+      "coded_accuracy": 0.8354814253222138,
+      "difference_vs_scalar": 0.007581501137225222,
+      "paired_ci95": [
+        -0.00530705079605762,
+        0.02047005307050796
+      ]
+    },
+    {
+      "dataset": "gsm_symbolic",
+      "coded_accuracy": 0.776,
+      "difference_vs_scalar": 0.010000000000000009,
+      "paired_ci95": [
+        -0.01,
+        0.032
+      ]
+    }
+  ],
+  "selected_sha256": "6d9e57a7f0cc00de2622477b37ddfdc9152b5050a20d45d65d9de50bb8d32b14",
+  "claim": "Neither primary confidence interval excludes zero; no established accuracy advantage. Exposed historical test panel."
+}

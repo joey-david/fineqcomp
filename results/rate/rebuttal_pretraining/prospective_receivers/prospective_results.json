@@ -1,0 +1,184 @@
+{
+  "status": "all target records audited",
+  "forecast_sha256": "0c0a63b9e8e75222229f3bc29dfcf5851bffbc8380269c6acb5949275337dec3",
+  "registered_targets": 6,
+  "scorable_positive_gain_targets": 6,
+  "all_cases_scorable": true,
+  "metrics": {
+    "primary": {
+      "rmse": 0.25291662685567845,
+      "by_receiver": {
+        "gemma2_2b_base": 0.16664892057802544,
+        "qwen3_17b_base": 0.3164834554132142
+      }
+    },
+    "text": {
+      "rmse": 0.2633000122172235,
+      "by_receiver": {
+        "gemma2_2b_base": 0.1864857477068644,
+        "qwen3_17b_base": 0.32229933100984215
+      }
+    },
+    "nll": {
+      "rmse": 0.35165638295226326,
+      "by_receiver": {
+        "gemma2_2b_base": 0.32864900824660676,
+        "qwen3_17b_base": 0.3732482454354735
+      }
+    },
+    "mean": {
+      "rmse": 0.36475210360667437,
+      "by_receiver": {
+        "gemma2_2b_base": 0.33733618293856066,
+        "qwen3_17b_base": 0.39024670895656527
+      }
+    }
+  },
+  "records": [
+    {
+      "run_id": "transposed-code__gemma2-2b-base__kind-code__all-linear-r16__s11__c5ab990829",
+      "model_key": "gemma2_2b_base",
+      "dataset_key": "kind_code",
+      "raw_gain": 0.18087656911433614,
+      "rates": {
+        "raw": {
+          "interpolated": 1.1974556911927565,
+          "first_measured_file": 1.5296462802021695
+        },
+        "best": {
+          "interpolated": 1.1974556911927565,
+          "first_measured_file": 1.5296462802021695
+        }
+      },
+      "predictions": {
+        "primary": 0.9524491412060637,
+        "mean": 0.6597951828452931,
+        "nll": 0.6972709021179311,
+        "text": 0.9330628705534045
+      },
+      "codecs_audited": 14,
+      "best_validation_replay_error": 0.0
+    },
+    {
+      "run_id": "transposed-code__qwen3-17b-base__kind-code__all-linear-r16__s11__e828063de8",
+      "model_key": "qwen3_17b_base",
+      "dataset_key": "kind_code",
+      "raw_gain": 0.1391066189555754,
+      "rates": {
+        "raw": {
+          "interpolated": 1.313805768608775,
+          "first_measured_file": 1.5446052264450187
+        },
+        "best": {
+          "interpolated": 1.313805768608775,
+          "first_measured_file": 1.5446052264450187
+        }
+      },
+      "predictions": {
+        "primary": 0.9477144315145251,
+        "mean": 0.6597951828452931,
+        "nll": 0.7131370754307752,
+        "text": 0.9330628705534045
+      },
+      "codecs_audited": 14,
+      "best_validation_replay_error": 0.0
+    },
+    {
+      "run_id": "transposed-math__gemma2-2b-base__panel-math__all-linear-r16__s11__f1e34f90bb",
+      "model_key": "gemma2_2b_base",
+      "dataset_key": "panel_math",
+      "raw_gain": 0.5465186815432573,
+      "rates": {
+        "raw": {
+          "interpolated": 0.804346306130092,
+          "first_measured_file": 0.9151889176528599
+        },
+        "best": {
+          "interpolated": 0.8435395228109938,
+          "first_measured_file": 0.9151889176528599
+        }
+      },
+      "predictions": {
+        "primary": 0.7591005169473244,
+        "mean": 0.6597951828452931,
+        "nll": 0.6573772604674698,
+        "text": 0.7453503930205804
+      },
+      "codecs_audited": 14,
+      "best_validation_replay_error": 0.0
+    },
+    {
+      "run_id": "transposed-math__qwen3-17b-base__panel-math__all-linear-r16__s11__15a4865660",
+      "model_key": "qwen3_17b_base",
+      "dataset_key": "panel_math",
+      "raw_gain": 0.11317174588250406,
+      "rates": {
+        "raw": {
+          "interpolated": 0.7590156721119663,
+          "first_measured_file": 0.8004788276844454
+        },
+        "best": {
+          "interpolated": 0.7883399025446868,
+          "first_measured_file": 0.8004788276844454
+        }
+      },
+      "predictions": {
+        "primary": 0.7447701827748986,
+        "mean": 0.6597951828452931,
+        "nll": 0.5732710840069967,
+        "text": 0.7453503930205804
+      },
+      "codecs_audited": 14,
+      "best_validation_replay_error": 0.0
+    },
+    {
+      "run_id": "transposed-xbrl__gemma2-2b-base__xbrl-tags__all-linear-r16__s11__01e1bdc87c",
+      "model_key": "gemma2_2b_base",
+      "dataset_key": "xbrl_tags",
+      "raw_gain": 2.1412032574665227,
+      "rates": {
+        "raw": {
+          "interpolated": 0.5235723070449495,
+          "first_measured_file": 0.5382554394723866
+        },
+        "best": {
+          "interpolated": 0.5236103956890528,
+          "first_measured_file": 0.5382554394723866
+        }
+      },
+      "predictions": {
+        "primary": 0.3964985042632836,
+        "mean": 0.6597951828452931,
+        "nll": 0.7215732728194579,
+        "text": 0.36617427061372687
+      },
+      "codecs_audited": 14,
+      "best_validation_replay_error": 0.0
+    },
+    {
+      "run_id": "transposed-xbrl__qwen3-17b-base__xbrl-tags__all-linear-r16__s11__42234b4b9d",
+      "model_key": "qwen3_17b_base",
+      "dataset_key": "xbrl_tags",
+      "raw_gain": 1.390091424491479,
+      "rates": {
+        "raw": {
+          "interpolated": 0.7721508105415598,
+          "first_measured_file": 0.7994279216106673
+        },
+        "best": {
+          "interpolated": 0.7721512699122708,
+          "first_measured_file": 0.7994279216106673
+        }
+      },
+      "predictions": {
+        "primary": 0.3664862047728257,
+        "mean": 0.6597951828452931,
+        "nll": 0.6678187127183893,
+        "text": 0.36617427061372687
+      },
+      "codecs_audited": 14,
+      "best_validation_replay_error": 0.0
+    }
+  ],
+  "scope": "Two receivers, three source families, one training seed. Failures retained. Two receiver groups are insufficient for a precise transfer uncertainty estimate."
+}

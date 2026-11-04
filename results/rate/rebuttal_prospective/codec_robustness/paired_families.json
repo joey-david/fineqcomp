@@ -1,0 +1,3389 @@
+{
+  "checkpoints": 12,
+  "frontier_cells": 540,
+  "same_saved_raw_gain_and_base_totals_verified": true,
+  "original_values_normalization": true,
+  "rows": [
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2909000041118995,
+      "first_feasible": 0.335340690612793,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5945093607830749,
+      "first_feasible": 0.6488119125366211,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.8481890806753926,
+      "first_feasible": 0.8995380401611328,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.9598746897874608,
+      "first_feasible": 1.0224214553833009,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07059277070310181,
+      "first_feasible": 0.08158283233642578,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1256466606210611,
+      "first_feasible": 0.13909568786621093,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.25845863484831666,
+      "first_feasible": 0.25938167572021487,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.4219608833692327,
+      "first_feasible": 0.4282573699951172,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.3095313677500737,
+      "first_feasible": 0.335340690612793,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.644504230678119,
+      "first_feasible": 0.6488119125366211,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.933172039357153,
+      "first_feasible": 1.0224214553833009,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 1.13324271146544,
+      "first_feasible": 1.5095624923706055,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07283639613475476,
+      "first_feasible": 0.08158283233642578,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.13523443615379305,
+      "first_feasible": 0.13909568786621093,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.36195982921301173,
+      "first_feasible": 0.36661949157714846,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s11__aa3871047c",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.6833945944996216,
+      "first_feasible": 0.7153385162353516,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2865655640444586,
+      "first_feasible": 0.3353538513183594,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5380306371894784,
+      "first_feasible": 0.5861701965332031,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.8042582980045575,
+      "first_feasible": 0.8369318008422851,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.8959566451848323,
+      "first_feasible": 0.8996261596679688,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0695865035164421,
+      "first_feasible": 0.08158283233642578,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.11847396412191358,
+      "first_feasible": 0.13906211853027345,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.23789838801567595,
+      "first_feasible": 0.2593355178833008,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.3384202561692109,
+      "first_feasible": 0.3666984558105469,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.3037274179055022,
+      "first_feasible": 0.3353538513183594,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5864745846203004,
+      "first_feasible": 0.6488651275634766,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.8811149188660364,
+      "first_feasible": 0.8996261596679688,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 1.0308196710885047,
+      "first_feasible": 1.5098005294799806,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07199626247321304,
+      "first_feasible": 0.08158283233642578,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.12801698914401421,
+      "first_feasible": 0.13906211853027345,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.3121896321920475,
+      "first_feasible": 0.3666984558105469,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s22__d79db6a95e",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.552792420143472,
+      "first_feasible": 0.7151870727539062,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.30401249953478143,
+      "first_feasible": 0.3353429794311523,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5511759725108013,
+      "first_feasible": 0.5861631393432617,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7781558558640967,
+      "first_feasible": 0.8369083404541016,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.9029496505761917,
+      "first_feasible": 1.0224925994873046,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0704851744910334,
+      "first_feasible": 0.08158283233642578,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.12239823470422534,
+      "first_feasible": 0.13904933929443358,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.25096730776262927,
+      "first_feasible": 0.2593351364135742,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.46749314462686753,
+      "first_feasible": 0.500218391418457,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.31858385633746517,
+      "first_feasible": 0.3353429794311523,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5776562287341482,
+      "first_feasible": 0.5861631393432617,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.86553799501333,
+      "first_feasible": 0.899609375,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 1.06189926732452,
+      "first_feasible": 1.5097789764404297,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0725210485782842,
+      "first_feasible": 0.08158283233642578,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.13053448254461192,
+      "first_feasible": 0.13904933929443358,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.3517996574267148,
+      "first_feasible": 0.36678218841552734,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-kind-code__mistral-7b-base__kind-code__all-linear-r16__s33__d6755d3785",
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.6360949586237765,
+      "first_feasible": 0.7155614852905273,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.26034586868013054,
+      "first_feasible": 0.27254428863525393,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.4415439229888116,
+      "first_feasible": 0.4607704162597656,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6411344960631375,
+      "first_feasible": 0.6488348007202148,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.7920329298184218,
+      "first_feasible": 0.8368968963623047,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08153622354780125,
+      "first_feasible": 0.08158321380615234,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1367943966400916,
+      "first_feasible": 0.13891029357910156,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.30107865721988397,
+      "first_feasible": 0.3662544250488281,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.47993734909898084,
+      "first_feasible": 0.4994789123535156,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2676892602962686,
+      "first_feasible": 0.27254428863525393,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.4616604617399454,
+      "first_feasible": 0.5234670639038086,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7100008163685997,
+      "first_feasible": 0.7115240097045898,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.9044157766760186,
+      "first_feasible": 1.0224609375,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08509479204574072,
+      "first_feasible": 0.13891029357910156,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1583236080539377,
+      "first_feasible": 0.19236907958984376,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.4070098731930055,
+      "first_feasible": 0.42771205902099607,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s11__a40ac04e3d",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.5605375597962073,
+      "first_feasible": 0.7139842987060547,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2619958223350055,
+      "first_feasible": 0.2725496292114258,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.47294917783553464,
+      "first_feasible": 0.5234712600708008,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7059643373788815,
+      "first_feasible": 0.7115428924560547,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.86561676774688,
+      "first_feasible": 0.8996131896972657,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0831687515189533,
+      "first_feasible": 0.13892879486083984,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.18434043315278897,
+      "first_feasible": 0.19237289428710938,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.3517887015369443,
+      "first_feasible": 0.3662008285522461,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.48844318308781887,
+      "first_feasible": 0.4994861602783203,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.26768214098179866,
+      "first_feasible": 0.2725496292114258,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.4931647765351947,
+      "first_feasible": 0.5234712600708008,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7551358973035496,
+      "first_feasible": 0.7742349624633789,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.9851236242974165,
+      "first_feasible": 1.0225004196166991,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0863868623414982,
+      "first_feasible": 0.13892879486083984,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.19680888165685523,
+      "first_feasible": 0.20424327850341797,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.4679832012096278,
+      "first_feasible": 0.4994861602783203,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s22__4d40f6fb72",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.5907177128674539,
+      "first_feasible": 0.714053726196289,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2637955981385936,
+      "first_feasible": 0.2725496292114258,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.4552784886314559,
+      "first_feasible": 0.46075687408447263,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7042574385742842,
+      "first_feasible": 0.7115049362182617,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.893542231593427,
+      "first_feasible": 0.8994840621948242,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08565698938551387,
+      "first_feasible": 0.13889045715332032,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1986950806910376,
+      "first_feasible": 0.20427532196044923,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.4729381039876299,
+      "first_feasible": 0.49942684173583984,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.5480122072820305,
+      "first_feasible": 0.7142074584960938,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.26957117756559557,
+      "first_feasible": 0.2725496292114258,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.47295497258404906,
+      "first_feasible": 0.5234457015991211,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7735850020471734,
+      "first_feasible": 0.7741500854492187,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 1.0005688258848384,
+      "first_feasible": 1.022379493713379,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08827846592439624,
+      "first_feasible": 0.13889045715332032,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.22408848634898348,
+      "first_feasible": 0.25897674560546874,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.48322589960708595,
+      "first_feasible": 0.49942684173583984,
+      "bracketed": true
+    },
+    {
+      "run_id": "mistral-panel-math__mistral-7b-base__panel-math__all-linear-r16__s33__5def8675b7",
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.6910840418496631,
+      "first_feasible": 0.7142074584960938,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.36035716180564087,
+      "first_feasible": 0.3959723138189935,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5053781618374236,
+      "first_feasible": 0.5213430825766031,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6669064466457721,
+      "first_feasible": 0.7093862558340097,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.8384960531648541,
+      "first_feasible": 0.8974139721362622,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.05248630004264063,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07051714997391427,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.09591686884129547,
+      "first_feasible": 0.1370146119749391,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.13288505555815938,
+      "first_feasible": 0.1370146119749391,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.36251639854637296,
+      "first_feasible": 0.3959723138189935,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5091876378467612,
+      "first_feasible": 0.5213430825766031,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6837292118958292,
+      "first_feasible": 0.7093862558340097,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.883147843248421,
+      "first_feasible": 0.8974139721362622,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.052790522409607465,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07097348352436453,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1015305223171489,
+      "first_feasible": 0.1370146119749391,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s11__5ebaf38834",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1525070280107004,
+      "first_feasible": 0.19036052753398944,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.3652514325436658,
+      "first_feasible": 0.3959738991477273,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.512820046473585,
+      "first_feasible": 0.5213430825766031,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6700123731570979,
+      "first_feasible": 0.7093862558340097,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.8105343821068782,
+      "first_feasible": 0.8347415676364651,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.05249171341916932,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07052527003870732,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.09477273733152859,
+      "first_feasible": 0.1371162711799919,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.12881171677841102,
+      "first_feasible": 0.1371162711799919,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.36832030463968307,
+      "first_feasible": 0.3959738991477273,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5180870784110898,
+      "first_feasible": 0.5213430825766031,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6925149777346578,
+      "first_feasible": 0.7093862558340097,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.866942265448424,
+      "first_feasible": 0.8974117923092533,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0529270981088492,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07117834707322712,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.10216897409976522,
+      "first_feasible": 0.1371162711799919,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s22__4340ebd7bd",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.13661885558932746,
+      "first_feasible": 0.1371162711799919,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.34521615850250326,
+      "first_feasible": 0.39594595772879465,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.46804069262544207,
+      "first_feasible": 0.5213333724381087,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6069414109378627,
+      "first_feasible": 0.6466819465934456,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.7466551777406774,
+      "first_feasible": 0.7720655961470171,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.051130908338145736,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06848406241717193,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07889595486458766,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.11453752371738585,
+      "first_feasible": 0.13708060128348215,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.3481191868592722,
+      "first_feasible": 0.39594595772879465,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.47365165128233266,
+      "first_feasible": 0.5213333724381087,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6288345214494027,
+      "first_feasible": 0.6466819465934456,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.808686378424166,
+      "first_feasible": 0.834743747463474,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0515834551012562,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06916288256183763,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07971053903818648,
+      "first_feasible": 0.07981654575892858,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-kind-code__qwen25-7b-base__kind-code__all-linear-r16__s33__c104401224",
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.12606716108167634,
+      "first_feasible": 0.13708060128348215,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.12753477196716548,
+      "first_feasible": 0.14503934785917208,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.2203699170247271,
+      "first_feasible": 0.2704840325689935,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.3441935174925557,
+      "first_feasible": 0.3959742954799107,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.43220571695598914,
+      "first_feasible": 0.45866156243658684,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.04856451793229809,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06463427864230874,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07427613506831512,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07749008721031726,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.1314723619342658,
+      "first_feasible": 0.14503934785917208,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.23635045522821818,
+      "first_feasible": 0.2704840325689935,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.3837924895289647,
+      "first_feasible": 0.3959742954799107,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.5183683261053207,
+      "first_feasible": 0.5213434789087865,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.049542618112207684,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06610142891217313,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0760367153921524,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s11__b456af4c70",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 11,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07934847755214548,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.1299520624538147,
+      "first_feasible": 0.14503934785917208,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.23284954610898306,
+      "first_feasible": 0.2704840325689935,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.37013281660498126,
+      "first_feasible": 0.39595467703683035,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.47762242964290885,
+      "first_feasible": 0.5213345614346591,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.04851844600405893,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06456517074995,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07419320559748464,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07740255054666285,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.13598626655804796,
+      "first_feasible": 0.14503934785917208,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.2501323886046436,
+      "first_feasible": 0.2704840325689935,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.43815847368456606,
+      "first_feasible": 0.45865938260957795,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.5895278954747073,
+      "first_feasible": 0.6467025558669846,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.049754084612064764,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06641862866195875,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07641735509189515,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s22__df87eb47ab",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 22,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07975026390187394,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.1299552132362391,
+      "first_feasible": 0.14503934785917208,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.22767134034585604,
+      "first_feasible": 0.2704806637454343,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.36624978976862044,
+      "first_feasible": 0.39595646053165584,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.45701603372222643,
+      "first_feasible": 0.45863659350903,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.048918256726288356,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06516488683329413,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07491286489749761,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07816219091889877,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.13348699093307365,
+      "first_feasible": 0.14503934785917208,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.24048120600894543,
+      "first_feasible": 0.2704806637454343,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.41232290247215936,
+      "first_feasible": 0.45863659350903,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.5630092551636975,
+      "first_feasible": 0.583994283304586,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.04987651408744151,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06660227287502389,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0766377281475733,
+      "first_feasible": 0.07981694209111201,
+      "bracketed": true
+    },
+    {
+      "run_id": "qwen25-panel-math__qwen25-7b-base__panel-math__all-linear-r16__s33__8c6fb050a1",
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "seed": 33,
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08434195818297834,
+      "first_feasible": 0.13722387536779626,
+      "bracketed": true
+    }
+  ],
+  "means": [
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2938260225637132,
+      "first_feasible": 0.3353458404541015,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07022148290352577,
+      "first_feasible": 0.08158283233642578,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.561238656827785,
+      "first_feasible": 0.6070484161376953,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.12217295314906668,
+      "first_feasible": 0.1390690485636393,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.810201078181349,
+      "first_feasible": 0.8577927271525065,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.249108110208874,
+      "first_feasible": 0.2593507766723633,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.919593661849495,
+      "first_feasible": 0.9815134048461914,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.4092914280551037,
+      "first_feasible": 0.43172473907470704,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.31061421399768036,
+      "first_feasible": 0.3353458404541015,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07245123572875066,
+      "first_feasible": 0.08158283233642578,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.6028783480108558,
+      "first_feasible": 0.6279467264811198,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.13126196928080638,
+      "first_feasible": 0.1390690485636393,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.893274984412173,
+      "first_feasible": 0.9405523300170898,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.34198303961059134,
+      "first_feasible": 0.3667000452677409,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 1.0753205499594882,
+      "first_feasible": 1.5097139994303383,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.6240939910889567,
+      "first_feasible": 0.7153623580932617,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2620457630512432,
+      "first_feasible": 0.2725478490193685,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08345398815075615,
+      "first_feasible": 0.11980082194010416,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.45659052981860065,
+      "first_feasible": 0.4816661834716796,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1732766368279727,
+      "first_feasible": 0.1785195032755534,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6837854240054345,
+      "first_feasible": 0.6906275431315104,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.37526848758148607,
+      "first_feasible": 0.4106273651123047,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.8503973097195763,
+      "first_feasible": 0.8786647160847982,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.5054642464896101,
+      "first_feasible": 0.5710575103759766,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.2683141929478876,
+      "first_feasible": 0.2725478490193685,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08658670677054504,
+      "first_feasible": 0.13890984853108726,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.47592673695306303,
+      "first_feasible": 0.5234613418579102,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.19307365868659213,
+      "first_feasible": 0.21852970123291016,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.7462405719064408,
+      "first_feasible": 0.7533030192057292,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.45273965800323973,
+      "first_feasible": 0.4755416870117188,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.9633694089527577,
+      "first_feasible": 1.0224469502766926,
+      "seeds": 3
+    },
+    {
+      "model": "mistral_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.6141131048377748,
+      "first_feasible": 0.7140818277994793,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.3569415842839367,
+      "first_feasible": 0.39596405689850517,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.05203630726665189,
+      "first_feasible": 0.07981654575892858,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.4954129669788169,
+      "first_feasible": 0.5213398458637717,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.06984216080993116,
+      "first_feasible": 0.07981654575892858,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6479534102469109,
+      "first_feasible": 0.6884848194204883,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08986185367913724,
+      "first_feasible": 0.11798247630461985,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.7985618710041366,
+      "first_feasible": 0.8347403786399147,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1254114320179854,
+      "first_feasible": 0.1370704948128044,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.35965196334844274,
+      "first_feasible": 0.39596405689850517,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.05243369187323762,
+      "first_feasible": 0.07981654575892858,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.5003087891800613,
+      "first_feasible": 0.5213398458637717,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07043823771980977,
+      "first_feasible": 0.07981654575892858,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.6683595703599633,
+      "first_feasible": 0.6884848194204883,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.09447001181836685,
+      "first_feasible": 0.11798247630461985,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.8529254957070037,
+      "first_feasible": 0.8765231706363298,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "kind_code",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.1383976815605681,
+      "first_feasible": 0.15485246666582117,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.1291473492190731,
+      "first_feasible": 0.14503934785917208,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.04866707355421512,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.2269636011598554,
+      "first_feasible": 0.27048290962780713,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0647881120751843,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.3601920412887192,
+      "first_feasible": 0.3959618110161323,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07446073518776579,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.4556147267737081,
+      "first_feasible": 0.47954423912675864,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "raw",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07768494289195964,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "native_uniform",
+      "interpolated": 0.13364853980846247,
+      "first_feasible": 0.14503934785917208,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.5,
+      "family": "svd_rank_precision",
+      "interpolated": 0.049724405603904655,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "native_uniform",
+      "interpolated": 0.24232134994726906,
+      "first_feasible": 0.27048290962780713,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.75,
+      "family": "svd_rank_precision",
+      "interpolated": 0.0663741101497186,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "native_uniform",
+      "interpolated": 0.41142462189523005,
+      "first_feasible": 0.43775675719950624,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.9,
+      "family": "svd_rank_precision",
+      "interpolated": 0.07636393287720696,
+      "first_feasible": 0.07981694209111201,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "native_uniform",
+      "interpolated": 0.5569684922479085,
+      "first_feasible": 0.5840134393601191,
+      "seeds": 3
+    },
+    {
+      "model": "qwen25_7b_base",
+      "dataset": "panel_math",
+      "reference": "union_best",
+      "tau": 0.95,
+      "family": "svd_rank_precision",
+      "interpolated": 0.08114689987899926,
+      "first_feasible": 0.09895258651667342,
+      "seeds": 3
+    }
+  ],
+  "comparisons": [
+    {
+      "reference": "raw",
+      "tau": 0.5,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8918398743747118,
+            "qwen25_7b_base": 0.36181648456051035
+          },
+          "qwen_over_mistral": {
+            "kind_code": 1.2148058948949545,
+            "panel_math": 0.4928427298930158
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.1884395586662553,
+            "qwen25_7b_base": 0.935252251948401
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.741031164752563,
+            "panel_math": 0.5831605490956296
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.5,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8127366322787949,
+            "qwen25_7b_base": 0.36629422628718306
+          },
+          "qwen_over_mistral": {
+            "kind_code": 1.1807632871256695,
+            "panel_math": 0.5321610439452227
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.4684562733257116,
+            "qwen25_7b_base": 1.000004965539158
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.9783497762101037,
+            "panel_math": 0.666247032353563
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.75,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8135407714061019,
+            "qwen25_7b_base": 0.458130118280816
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8827135496670421,
+            "panel_math": 0.49708346173983503
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.4182896652792945,
+            "qwen25_7b_base": 0.9276361344474868
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.5716663059189112,
+            "panel_math": 0.3738998705261419
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.75,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.7934559594706602,
+            "qwen25_7b_base": 0.5188226293727134
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8588109811417701,
+            "panel_math": 0.5615567770987407
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.2836753046013774,
+            "qwen25_7b_base": 1.000004965539158
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.5739346503287809,
+            "panel_math": 0.4471048856096733
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.9,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.843970024750302,
+            "qwen25_7b_base": 0.5558918829541516
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.799743949614787,
+            "panel_math": 0.5267618007690326
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.5064482937421355,
+            "qwen25_7b_base": 0.8286133897664405
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.360734355873798,
+            "panel_math": 0.19841989842431768
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.9,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8051217051281016,
+            "qwen25_7b_base": 0.5751206124623364
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8026237546988236,
+            "panel_math": 0.5733362576602778
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.583289513842669,
+            "qwen25_7b_base": 0.676515229982392
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.45491468280300007,
+            "panel_math": 0.19437803924558814
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.95,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.9247533394360827,
+            "qwen25_7b_base": 0.5705440534004008
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8683855752094483,
+            "panel_math": 0.5357668957395336
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.2349739374985358,
+            "qwen25_7b_base": 0.6194406812994429
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.30641108858283006,
+            "panel_math": 0.15369028260944756
+          }
+        }
+      }
+    },
+    {
+      "reference": "raw",
+      "tau": 0.95,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.895214178172625,
+            "qwen25_7b_base": 0.5744830984552403
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8504625352220463,
+            "panel_math": 0.5457647614024355
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.3227352029904382,
+            "qwen25_7b_base": 0.5823057850642263
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.31749511298930977,
+            "panel_math": 0.13977040953118997
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.5,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.863818141142412,
+            "qwen25_7b_base": 0.3716052001055791
+          },
+          "qwen_over_mistral": {
+            "kind_code": 1.1578734878859362,
+            "panel_math": 0.4981046225699283
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.195103242886236,
+            "qwen25_7b_base": 0.9483292865228169
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.7237101113022214,
+            "panel_math": 0.5742729739759527
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.5,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8127366322787949,
+            "qwen25_7b_base": 0.36629422628718306
+          },
+          "qwen_over_mistral": {
+            "kind_code": 1.1807632871256695,
+            "panel_math": 0.5321610439452227
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.702684799643388,
+            "qwen25_7b_base": 1.000004965539158
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.9783497762101037,
+            "panel_math": 0.574595271214693
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.75,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.789424165792886,
+            "qwen25_7b_base": 0.4843435797808012
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8298669057045857,
+            "panel_math": 0.50915683262226
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.470903261199389,
+            "qwen25_7b_base": 0.9423022536955352
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.5366233502799467,
+            "panel_math": 0.34377610390374763
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.75,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8336078838905275,
+            "qwen25_7b_base": 0.5188226293727134
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.8302294189592316,
+            "panel_math": 0.5167199332577033
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.57137553963281,
+            "qwen25_7b_base": 1.000004965539158
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.5739346503287809,
+            "panel_math": 0.3652452808052974
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.9,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8353984886272289,
+            "qwen25_7b_base": 0.6155737721742296
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.7482125683837243,
+            "panel_math": 0.5513297418875961
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.3238658224652442,
+            "qwen25_7b_base": 0.8083404607170832
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.27624180405536425,
+            "panel_math": 0.16867073941346775
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.9,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8009155845608735,
+            "qwen25_7b_base": 0.6358263027033406
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.7320005463257728,
+            "panel_math": 0.5811164246508265
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 1.2968138214013818,
+            "qwen25_7b_base": 0.676515229982392
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.3217411010093456,
+            "panel_math": 0.16784425902317388
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.95,
+      "metric": "interpolated",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.8958904477265424,
+            "qwen25_7b_base": 0.6530095477873226
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.793182549835151,
+            "panel_math": 0.5781463341807457
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 0.9840073988955308,
+            "qwen25_7b_base": 0.58633135298214
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.22175775369841888,
+            "panel_math": 0.1321367338357568
+          }
+        }
+      }
+    },
+    {
+      "reference": "union_best",
+      "tau": 0.95,
+      "metric": "first_feasible",
+      "families": {
+        "native_uniform": {
+          "math_over_code": {
+            "mistral_7b_base": 0.6772454588501488,
+            "qwen25_7b_base": 0.6662840857203383
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.5805888870124203,
+            "panel_math": 0.5711919226734203
+          }
+        },
+        "svd_rank_precision": {
+          "math_over_code": {
+            "mistral_7b_base": 0.9982099557248224,
+            "qwen25_7b_base": 0.6390120134813074
+          },
+          "qwen_over_mistral": {
+            "kind_code": 0.21646717207565608,
+            "panel_math": 0.1385731756003462
+          }
+        }
+      }
+    }
+  ],
+  "boundary": "Saved pre-review panel, not a new blind experiment; two receivers, two tasks, three seeds each. Codec grids differ; union-best reference uses the same target for both. No per-example uncertainty. Do not generalize a preserved relation to every receiver ordering."
+}
